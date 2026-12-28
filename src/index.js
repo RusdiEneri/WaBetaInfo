@@ -1,4 +1,3 @@
-import fs from "fs";
 import { WEBHOOK_URL } from "./config.js";
 import { fetchCategories, fetchPosts } from "./fetchPosts.js";
 import {
@@ -48,27 +47,27 @@ async function main() {
     categories,
   });
 
-  const readmeMissing = !fs.existsSync("README.md");
   const dataChanged = snapshotFingerprint !== state.fingerprint;
   const latest = nextHistory[0];
 
-  if (dataChanged || readmeMissing) {
-    // Pertahankan timestamp update terakhir jika isi snapshot sebenarnya tidak berubah
-    const updatedAt =
-      state.fingerprint === snapshotFingerprint && state.updatedAt ? state.updatedAt : nowIso;
+  // Timestamp hanya bergeser saat data berubah, agar README tidak berubah tiap run
+  const updatedAt = dataChanged || !state.updatedAt ? nowIso : state.updatedAt;
 
-    if (historyChanged || !fs.existsSync("data/history.json")) {
-      writeHistory(nextHistory);
-    }
+  if (historyChanged) {
+    writeHistory(nextHistory);
+  }
 
-    updateReadme({
-      history: nextHistory,
-      categories,
-      categoryMap,
-      total: feed.total,
-      updatedAt,
-    });
+  // Selalu regenerasi README supaya perubahan template/kode ikut terpakai.
+  // Saat data identik, isi file tetap sama sehingga git tidak mendeteksi perubahan.
+  updateReadme({
+    history: nextHistory,
+    categories,
+    categoryMap,
+    total: feed.total,
+    updatedAt,
+  });
 
+  if (dataChanged) {
     writeState({
       schemaVersion: 1,
       fingerprint: snapshotFingerprint,
@@ -85,7 +84,7 @@ async function main() {
       `✅ README.md + data diperbarui (${newPosts.length} artikel baru, riwayat ${nextHistory.length}/${feed.total} total artikel).`
     );
   } else {
-    console.log("✅ Data WABetaInfo identik. Tidak ada update README/state.");
+    console.log("✅ Data WABetaInfo identik. README diregenerasi tanpa perubahan isi.");
   }
 
   if (newPosts.length > 0) {
@@ -105,6 +104,6 @@ try {
   console.log("WaBetaInfo Monitor finished.");
   process.exit(0);
 } catch (err) {
-  console.error("Fatal error:", err?.message || err);
+  console.error("Fatal error:", err);
   process.exit(1);
 }

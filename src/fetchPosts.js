@@ -1,5 +1,5 @@
 import axios from "axios";
-import { API_BASE, CATEGORIES, PER_PAGE } from "./config.js";
+import { API_BASE, CATEGORIES, MAX_HISTORY } from "./config.js";
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -152,7 +152,7 @@ export async function fetchCategories() {
 
 export async function fetchPosts() {
   const params = {
-    per_page: PER_PAGE,
+    per_page: MAX_HISTORY,
     orderby: "date",
     order: "desc",
     _fields: FIELDS,

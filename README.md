@@ -1,12 +1,11 @@
-# 📰 WABetaInfo — Berita & Bocoran WhatsApp Terbaru
+# 📰 WABetaInfo: Berita & Bocoran WhatsApp Terbaru
 
-> Tracker otomatis berita, bocoran fitur, dan pembaruan WhatsApp Beta dari **[WABetaInfo](https://wabetainfo.com/)**. Data diambil dari REST API WordPress situs sumber, ditampilkan langsung di README ini, dan diperbarui otomatis oleh **GitHub Actions**.
+> Berita, bocoran fitur, dan pembaruan WhatsApp Beta dari **[WABetaInfo](https://wabetainfo.com/)**. Data diambil dari REST API WordPress situs sumber, lalu README ini diperbarui otomatis oleh **GitHub Actions** setiap 30 menit.
 
 🕒 **Update terakhir:** Senin, 28 Desember 2026 pukul 07.01.47 WIB
 📚 **Artikel di riwayat:** 30
 🗂️ **Total artikel di sumber:** 3.109
-🏷️ **Kategori tersedia:** 8
-🆕 **Artikel terbaru:** [WhatsApp is rolling out a hub for recent chat media on Android](https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-for-recent-chat-media-on-android/) · 28 Des 2026, 07.00 WIB
+🆕 **Artikel terbaru:** [WhatsApp is rolling out a hub for recent chat media on Android](https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-for-recent-chat-media-on-android/), terbit 28 Des 2026, 07.00 WIB
 
 ---
 
@@ -14,16 +13,16 @@
 
 | Thumbnail | Artikel |
 | --- | --- |
-| <img src="https://wabetainfo.com/wp-content/uploads/2026/12/WA_MEDIA_HUB_SHARED_WITH_YOU_FEATURE_ANDROID.webp" width="240" alt="WhatsApp is rolling out a hub for recent chat media on Android"> | **[WhatsApp is rolling out a hub for recent chat media on Android](https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-for-recent-chat-media-on-android/)**<br>`ANDROID` · 🕒 28 Des 2026, 07.00 WIB · ⏱️ 4 menit baca<br><br>With the WhatsApp beta for Android 2.27.2.1 update from Google Play, WhatsApp is rolling out a new hub to find recent media files. |
-| <img src="https://wabetainfo.com/wp-content/uploads/2026/12/WA_END_TO_END_ENCRYPTION_AUTOMATIC_VERIFICATION_FEATURE_ANDROID_IOS.webp" width="240" alt="WhatsApp is updating end-to-end encryption for quantum safety"> | **[WhatsApp is updating end-to-end encryption for quantum safety](https://wabetainfo.com/whatsapp-is-updating-end-to-end-encryption-for-quantum-safety/)**<br>`ANDROID` `IOS` `NEWS` · 🕒 27 Des 2026, 07.00 WIB · ⏱️ 5 menit baca<br><br>WhatsApp is rolling out post-quantum support for end-to-end encryption on Android, iOS, and Web to resist future quantum computers. |
-| <img src="https://wabetainfo.com/wp-content/uploads/2026/12/WA_SHARE_GROUP_STATUS_UPDATES_PERMISSION_FEATURE_ANDROID.webp" width="240" alt="WhatsApp is testing group status permissions on Android"> | **[WhatsApp is testing group status permissions on Android](https://wabetainfo.com/whatsapp-is-testing-group-status-permissions-on-android/)**<br>`ANDROID` · 🕒 26 Des 2026, 07.00 WIB · ⏱️ 4 menit baca<br><br>With the WhatsApp beta for Android 2.27.1.9 update from Google Play, WhatsApp is working on status permissions for admins in group chats. |
-| <img src="https://wabetainfo.com/wp-content/uploads/2026/12/WA_FESTIVE_LOOK_CHAT_SCREEN_IOS.webp" width="240" alt="WhatsApp introduces festive updates for the chat interface on iOS"> | **[WhatsApp introduces festive updates for the chat interface on iOS](https://wabetainfo.com/whatsapp-introduces-festive-updates-for-the-chat-interface-on-ios/)**<br>`IOS` · 🕒 25 Des 2026, 19.37 WIB · ⏱️ 3 menit baca<br><br>With the WhatsApp beta for iOS 26.49.10.71 update from TestFlight, WhatsApp is rolling out festive animations for chats during the holidays. |
-| <img src="https://wabetainfo.com/wp-content/uploads/2026/12/WA_FESTIVE_LOOK_CHAT_SCREEN_ANDROID.webp" width="240" alt="WhatsApp launches a festive look for chats on Android"> | **[WhatsApp launches a festive look for chats on Android](https://wabetainfo.com/whatsapp-launches-a-festive-look-for-chats-on-android/)**<br>`ANDROID` · 🕒 25 Des 2026, 07.00 WIB · ⏱️ 4 menit baca<br><br>With the WhatsApp beta for Android 2.27.1.8 update from Google Play, WhatsApp is rolling out festive features for chats during the holidays. |
-| <img src="https://wabetainfo.com/wp-content/uploads/2026/12/WA_END_TO_END_ENCRYPTION_AUTOMATIC_VERIFICATION_FEATURE_ANDROID_IOS.webp" width="240" alt="WhatsApp is rolling out post-quantum encryption for messages"> | **[WhatsApp is rolling out post-quantum encryption for messages](https://wabetainfo.com/whatsapp-is-rolling-out-post-quantum-encryption-for-messages/)**<br>`ANDROID` `IOS` `WEB` · 🕒 24 Des 2026, 07.00 WIB · ⏱️ 4 menit baca<br><br>WhatsApp is rolling out a post-quantum encryption layer to protect chats against future quantum computers on Android, iOS, and Web. |
-| <img src="https://wabetainfo.com/wp-content/uploads/2026/12/WA_NEW_SHORTCUT_TO_SCHEDULE_MESSAGES_CHAT_BAR_FEATURE_ANDROID.webp" width="240" alt="WhatsApp is rolling out a tool to schedule messages on Android"> | **[WhatsApp is rolling out a tool to schedule messages on Android](https://wabetainfo.com/whatsapp-is-rolling-out-a-tool-to-schedule-messages-on-android/)**<br>`ANDROID` · 🕒 23 Des 2026, 07.00 WIB · ⏱️ 4 menit baca<br><br>With the WhatsApp beta for Android 2.27.1.6 update from Google Play, WhatsApp is rolling out a shortcut to schedule messages in the chat bar. |
-| <img src="https://wabetainfo.com/wp-content/uploads/2026/12/WA_LOOP_SHORT_VIDEOS_FEATURE_ANDROID.webp" width="240" alt="WhatsApp is rolling out a feature to loop short videos on Android"> | **[WhatsApp is rolling out a feature to loop short videos on Android](https://wabetainfo.com/whatsapp-is-rolling-out-a-feature-to-loop-short-videos-on-android/)**<br>`ANDROID` · 🕒 22 Des 2026, 07.01 WIB · ⏱️ 4 menit baca<br><br>With the WhatsApp beta for Android 2.27.1.5 update from Google Play, WhatsApp is rolling out automatic replay for short videos in chats. |
-| <img src="https://wabetainfo.com/wp-content/uploads/2026/12/WA_NEW_EMAIL_REMINDERS_FEATURE_ANDROID_IOS.webp" width="240" alt="WhatsApp is rolling out email reminders on Android and iOS"> | **[WhatsApp is rolling out email reminders on Android and iOS](https://wabetainfo.com/whatsapp-is-rolling-out-email-reminders-on-android-and-ios/)**<br>`ANDROID` `IOS` · 🕒 21 Des 2026, 07.00 WIB · ⏱️ 4 menit baca<br><br>WhatsApp is rolling out email reminders on Android and iOS to inform users about missed messages, calls, and new groups they were added to. |
-| <img src="https://wabetainfo.com/wp-content/uploads/2026/12/WA_WHATSAPP_ZAP_FEATURE_ANDROID.webp" width="240" alt="WhatsApp introduces instant photos and videos on Android"> | **[WhatsApp introduces instant photos and videos on Android](https://wabetainfo.com/whatsapp-introduces-instant-photos-and-videos-on-android/)**<br>`ANDROID` `IOS` `NEWS` · 🕒 20 Des 2026, 07.00 WIB · ⏱️ 5 menit baca<br><br>WhatsApp is rolling out Zaps on Android beta, a feature that lets users share instant photos and videos with their chats and groups. |
+| <img src="https://wabetainfo.com/wp-content/uploads/2026/12/WA_MEDIA_HUB_SHARED_WITH_YOU_FEATURE_ANDROID.webp" width="240" alt="WhatsApp is rolling out a hub for recent chat media on Android"> | **[WhatsApp is rolling out a hub for recent chat media on Android](https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-for-recent-chat-media-on-android/)**<br>`ANDROID`<br>Terbit 28 Des 2026, 07.00 WIB, estimasi 4 menit baca<br><br>With the WhatsApp beta for Android 2.27.2.1 update from Google Play, WhatsApp is rolling out a new hub to find recent media files. |
+| <img src="https://wabetainfo.com/wp-content/uploads/2026/12/WA_END_TO_END_ENCRYPTION_AUTOMATIC_VERIFICATION_FEATURE_ANDROID_IOS.webp" width="240" alt="WhatsApp is updating end-to-end encryption for quantum safety"> | **[WhatsApp is updating end-to-end encryption for quantum safety](https://wabetainfo.com/whatsapp-is-updating-end-to-end-encryption-for-quantum-safety/)**<br>`ANDROID` `IOS` `NEWS`<br>Terbit 27 Des 2026, 07.00 WIB, estimasi 5 menit baca<br><br>WhatsApp is rolling out post-quantum support for end-to-end encryption on Android, iOS, and Web to resist future quantum computers. |
+| <img src="https://wabetainfo.com/wp-content/uploads/2026/12/WA_SHARE_GROUP_STATUS_UPDATES_PERMISSION_FEATURE_ANDROID.webp" width="240" alt="WhatsApp is testing group status permissions on Android"> | **[WhatsApp is testing group status permissions on Android](https://wabetainfo.com/whatsapp-is-testing-group-status-permissions-on-android/)**<br>`ANDROID`<br>Terbit 26 Des 2026, 07.00 WIB, estimasi 4 menit baca<br><br>With the WhatsApp beta for Android 2.27.1.9 update from Google Play, WhatsApp is working on status permissions for admins in group chats. |
+| <img src="https://wabetainfo.com/wp-content/uploads/2026/12/WA_FESTIVE_LOOK_CHAT_SCREEN_IOS.webp" width="240" alt="WhatsApp introduces festive updates for the chat interface on iOS"> | **[WhatsApp introduces festive updates for the chat interface on iOS](https://wabetainfo.com/whatsapp-introduces-festive-updates-for-the-chat-interface-on-ios/)**<br>`IOS`<br>Terbit 25 Des 2026, 19.37 WIB, estimasi 3 menit baca<br><br>With the WhatsApp beta for iOS 26.49.10.71 update from TestFlight, WhatsApp is rolling out festive animations for chats during the holidays. |
+| <img src="https://wabetainfo.com/wp-content/uploads/2026/12/WA_FESTIVE_LOOK_CHAT_SCREEN_ANDROID.webp" width="240" alt="WhatsApp launches a festive look for chats on Android"> | **[WhatsApp launches a festive look for chats on Android](https://wabetainfo.com/whatsapp-launches-a-festive-look-for-chats-on-android/)**<br>`ANDROID`<br>Terbit 25 Des 2026, 07.00 WIB, estimasi 4 menit baca<br><br>With the WhatsApp beta for Android 2.27.1.8 update from Google Play, WhatsApp is rolling out festive features for chats during the holidays. |
+| <img src="https://wabetainfo.com/wp-content/uploads/2026/12/WA_END_TO_END_ENCRYPTION_AUTOMATIC_VERIFICATION_FEATURE_ANDROID_IOS.webp" width="240" alt="WhatsApp is rolling out post-quantum encryption for messages"> | **[WhatsApp is rolling out post-quantum encryption for messages](https://wabetainfo.com/whatsapp-is-rolling-out-post-quantum-encryption-for-messages/)**<br>`ANDROID` `IOS` `WEB`<br>Terbit 24 Des 2026, 07.00 WIB, estimasi 4 menit baca<br><br>WhatsApp is rolling out a post-quantum encryption layer to protect chats against future quantum computers on Android, iOS, and Web. |
+| <img src="https://wabetainfo.com/wp-content/uploads/2026/12/WA_NEW_SHORTCUT_TO_SCHEDULE_MESSAGES_CHAT_BAR_FEATURE_ANDROID.webp" width="240" alt="WhatsApp is rolling out a tool to schedule messages on Android"> | **[WhatsApp is rolling out a tool to schedule messages on Android](https://wabetainfo.com/whatsapp-is-rolling-out-a-tool-to-schedule-messages-on-android/)**<br>`ANDROID`<br>Terbit 23 Des 2026, 07.00 WIB, estimasi 4 menit baca<br><br>With the WhatsApp beta for Android 2.27.1.6 update from Google Play, WhatsApp is rolling out a shortcut to schedule messages in the chat bar. |
+| <img src="https://wabetainfo.com/wp-content/uploads/2026/12/WA_LOOP_SHORT_VIDEOS_FEATURE_ANDROID.webp" width="240" alt="WhatsApp is rolling out a feature to loop short videos on Android"> | **[WhatsApp is rolling out a feature to loop short videos on Android](https://wabetainfo.com/whatsapp-is-rolling-out-a-feature-to-loop-short-videos-on-android/)**<br>`ANDROID`<br>Terbit 22 Des 2026, 07.01 WIB, estimasi 4 menit baca<br><br>With the WhatsApp beta for Android 2.27.1.5 update from Google Play, WhatsApp is rolling out automatic replay for short videos in chats. |
+| <img src="https://wabetainfo.com/wp-content/uploads/2026/12/WA_NEW_EMAIL_REMINDERS_FEATURE_ANDROID_IOS.webp" width="240" alt="WhatsApp is rolling out email reminders on Android and iOS"> | **[WhatsApp is rolling out email reminders on Android and iOS](https://wabetainfo.com/whatsapp-is-rolling-out-email-reminders-on-android-and-ios/)**<br>`ANDROID` `IOS`<br>Terbit 21 Des 2026, 07.00 WIB, estimasi 4 menit baca<br><br>WhatsApp is rolling out email reminders on Android and iOS to inform users about missed messages, calls, and new groups they were added to. |
+| <img src="https://wabetainfo.com/wp-content/uploads/2026/12/WA_WHATSAPP_ZAP_FEATURE_ANDROID.webp" width="240" alt="WhatsApp introduces instant photos and videos on Android"> | **[WhatsApp introduces instant photos and videos on Android](https://wabetainfo.com/whatsapp-introduces-instant-photos-and-videos-on-android/)**<br>`ANDROID` `IOS` `NEWS`<br>Terbit 20 Des 2026, 07.00 WIB, estimasi 5 menit baca<br><br>WhatsApp is rolling out Zaps on Android beta, a feature that lets users share instant photos and videos with their chats and groups. |
 
 ---
 
@@ -83,16 +82,15 @@
 
 - Workflow `.github/workflows/wabetainfo.yml` berjalan otomatis setiap **30 menit** (serta via `workflow_dispatch` / push perubahan workflow, `src/`, atau `package.json`).
 - `src/fetchPosts.js` mengambil data JSON dari REST API WordPress WABetaInfo:
-  - `GET /wp-json/wp/v2/posts?per_page=30&_fields=...` untuk artikel terbaru (bisa difilter lewat variabel `CATEGORIES`).
+  - `GET /wp-json/wp/v2/posts` untuk artikel terbaru (jumlah mengikuti `MAX_HISTORY`, maksimal 100, bisa difilter lewat `CATEGORIES`).
   - `GET /wp-json/wp/v2/categories` untuk peta id → nama, slug, dan jumlah artikel per kategori.
 - Setiap artikel dinormalisasi: judul & ringkasan dibersihkan dari tag HTML dan entity, gambar diambil dari `yoast_head_json.og_image`, estimasi baca dari `yoast_head_json.twitter_misc`.
 - `src/storage.js` menyimpan riwayat ke `data/history.json` beserta **fingerprint SHA-1** per artikel dan fingerprint snapshot README di `data/state.json`.
 - Jika ada artikel baru, artikel lama yang diperbarui, atau perubahan statistik kategori:
-  - `README.md` di-generate ulang oleh `src/readme.js`.
   - Artikel baru dikirim ke **Discord webhook** (jika secret `WEBHOOK_URL` diisi).
   - Workflow otomatis commit & push perubahan dengan pesan `docs: update berita WABetaInfo`.
-- Jika data identik, tidak ada file yang diubah sehingga workflow **tidak membuat commit kosong**.
-- Jika API gagal atau mengembalikan data kosong, README & state lama **tidak ditimpa** (run dianggap gagal / dilewati).
+- README selalu diregenerasi tiap run agar perubahan template ikut terpakai. Workflow hanya commit jika isi file benar-benar berubah, jadi tidak ada commit kosong.
+- Jika API gagal, run ikut gagal tanpa menyentuh README/state. Jika API mengembalikan 0 artikel, run dilewati.
 
 ### ⚙️ Variabel Environment (opsional)
 
@@ -100,15 +98,14 @@
 | --- | --- | --- |
 | `WEBHOOK_URL` | _(kosong)_ | Discord webhook untuk notifikasi artikel baru (lewati jika kosong) |
 | `CATEGORIES` | _(kosong)_ | ID kategori dipisah koma. Kosong = semua kategori. Contoh: `16,19` |
-| `PER_PAGE` | `30` | Jumlah artikel terbaru yang diambil per eksekusi (maks 100) |
-| `MAX_HISTORY` | `30` | Jumlah artikel yang disimpan di riwayat & ditampilkan di README |
+| `MAX_HISTORY` | `30` | Jumlah artikel yang disimpan di riwayat & ditampilkan di README (maks 100) |
 
 ---
 
 <div align="center">
 
-Dibuat dengan ❤️ oleh [RusdiEneri](https://github.com/RusdiEneri) · Sumber data: [WABetaInfo](https://wabetainfo.com/)
+Dibuat dengan ❤️ oleh [RusdiEneri](https://github.com/RusdiEneri). Sumber data: [WABetaInfo](https://wabetainfo.com/).
 
-_README ini dibuat otomatis oleh GitHub Actions — jangan edit manual._
+_README ini dibuat otomatis oleh GitHub Actions. Jangan edit manual._
 
 </div>

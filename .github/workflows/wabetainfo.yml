@@ -83,7 +83,6 @@ jobs:
       - name: Run WaBetaInfo Monitor
         env:
           WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
-          PER_PAGE: "30"
           MAX_HISTORY: "30"
         run: node src/index.js
 

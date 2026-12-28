@@ -4,6 +4,9 @@
   "type": "module",
   "description": "Scrape berita & bocoran WhatsApp dari wabetainfo.com ke README + Discord webhook",
   "main": "src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "start": "node src/index.js"
   },

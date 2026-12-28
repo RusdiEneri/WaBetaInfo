@@ -16,5 +16,4 @@ export const CATEGORIES = (process.env.CATEGORIES || "")
   .map(Number)
   .filter((n) => Number.isInteger(n) && n > 0);
 
-export const PER_PAGE = Math.min(Math.max(Number(process.env.PER_PAGE) || 30, 1), 100);
-export const MAX_HISTORY = Math.max(Number(process.env.MAX_HISTORY) || 30, 1);
+export const MAX_HISTORY = Math.min(Math.max(Number(process.env.MAX_HISTORY) || 30, 1), 100);

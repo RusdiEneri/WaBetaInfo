@@ -88,19 +88,18 @@ const buildCardRows = (history, categoryMap) =>
     .slice(0, FEATURED_COUNT)
     .map((post) => {
       const summary = truncate(post.description || post.excerpt || "", 220);
-      const meta = [
-        categoryTags(post, categoryMap),
-        `🕒 ${formatDate(post.publishedAt)} WIB`,
-        post.readingTime ? `⏱️ ${post.readingTime} menit baca` : null,
+      const detail = [
+        `Terbit ${formatDate(post.publishedAt)} WIB`,
+        post.readingTime ? `estimasi ${post.readingTime} menit baca` : null,
       ]
         .filter(Boolean)
-        .join(" · ");
+        .join(", ");
 
       const thumb = post.image
         ? `<img src="${escapeAttr(urlFor(post.image))}" width="240" alt="${escapeAttr(post.title)}">`
         : "_(tanpa gambar)_";
 
-      return `| ${thumb} | **[${escapeMd(post.title)}](${urlFor(post.link)})**<br>${meta}<br><br>${escapeMd(summary)} |`;
+      return `| ${thumb} | **[${escapeMd(post.title)}](${urlFor(post.link)})**<br>${categoryTags(post, categoryMap)}<br>${detail}<br><br>${escapeMd(summary)} |`;
     })
     .join("\n");
 
@@ -136,17 +135,16 @@ export function buildReadme({ history, categories, categoryMap, total, updatedAt
     : "| - | - | - | _Belum ada artikel._ |";
 
   const latestLine = latest
-    ? `🆕 **Artikel terbaru:** [${escapeMd(latest.title)}](${urlFor(latest.link)}) · ${formatDate(latest.publishedAt)} WIB`
+    ? `🆕 **Artikel terbaru:** [${escapeMd(latest.title)}](${urlFor(latest.link)}), terbit ${formatDate(latest.publishedAt)} WIB`
     : "🆕 **Artikel terbaru:** -";
 
-  return `# 📰 WABetaInfo — Berita & Bocoran WhatsApp Terbaru
+  return `# 📰 WABetaInfo: Berita & Bocoran WhatsApp Terbaru
 
-> Tracker otomatis berita, bocoran fitur, dan pembaruan WhatsApp Beta dari **[WABetaInfo](${SOURCE_URL})**. Data diambil dari REST API WordPress situs sumber, ditampilkan langsung di README ini, dan diperbarui otomatis oleh **GitHub Actions**.
+> Berita, bocoran fitur, dan pembaruan WhatsApp Beta dari **[WABetaInfo](${SOURCE_URL})**. Data diambil dari REST API WordPress situs sumber, lalu README ini diperbarui otomatis oleh **GitHub Actions** setiap 30 menit.
 
 🕒 **Update terakhir:** ${formatDateTime(updatedAt)} WIB
 📚 **Artikel di riwayat:** ${history.length}
 🗂️ **Total artikel di sumber:** ${formatNumber(total)}
-🏷️ **Kategori tersedia:** ${activeCategories.length}
 ${latestLine}
 
 ---
@@ -179,16 +177,15 @@ ${historyRows}
 
 - Workflow \`.github/workflows/wabetainfo.yml\` berjalan otomatis setiap **30 menit** (serta via \`workflow_dispatch\` / push perubahan workflow, \`src/\`, atau \`package.json\`).
 - \`src/fetchPosts.js\` mengambil data JSON dari REST API WordPress WABetaInfo:
-  - \`GET /wp-json/wp/v2/posts?per_page=30&_fields=...\` untuk artikel terbaru (bisa difilter lewat variabel \`CATEGORIES\`).
+  - \`GET /wp-json/wp/v2/posts\` untuk artikel terbaru (jumlah mengikuti \`MAX_HISTORY\`, maksimal 100, bisa difilter lewat \`CATEGORIES\`).
   - \`GET /wp-json/wp/v2/categories\` untuk peta id → nama, slug, dan jumlah artikel per kategori.
 - Setiap artikel dinormalisasi: judul & ringkasan dibersihkan dari tag HTML dan entity, gambar diambil dari \`yoast_head_json.og_image\`, estimasi baca dari \`yoast_head_json.twitter_misc\`.
 - \`src/storage.js\` menyimpan riwayat ke \`data/history.json\` beserta **fingerprint SHA-1** per artikel dan fingerprint snapshot README di \`data/state.json\`.
 - Jika ada artikel baru, artikel lama yang diperbarui, atau perubahan statistik kategori:
-  - \`README.md\` di-generate ulang oleh \`src/readme.js\`.
   - Artikel baru dikirim ke **Discord webhook** (jika secret \`WEBHOOK_URL\` diisi).
   - Workflow otomatis commit & push perubahan dengan pesan \`docs: update berita WABetaInfo\`.
-- Jika data identik, tidak ada file yang diubah sehingga workflow **tidak membuat commit kosong**.
-- Jika API gagal atau mengembalikan data kosong, README & state lama **tidak ditimpa** (run dianggap gagal / dilewati).
+- README selalu diregenerasi tiap run agar perubahan template ikut terpakai. Workflow hanya commit jika isi file benar-benar berubah, jadi tidak ada commit kosong.
+- Jika API gagal, run ikut gagal tanpa menyentuh README/state. Jika API mengembalikan 0 artikel, run dilewati.
 
 ### ⚙️ Variabel Environment (opsional)
 
@@ -196,16 +193,15 @@ ${historyRows}
 | --- | --- | --- |
 | \`WEBHOOK_URL\` | _(kosong)_ | Discord webhook untuk notifikasi artikel baru (lewati jika kosong) |
 | \`CATEGORIES\` | _(kosong)_ | ID kategori dipisah koma. Kosong = semua kategori. Contoh: \`16,19\` |
-| \`PER_PAGE\` | \`30\` | Jumlah artikel terbaru yang diambil per eksekusi (maks 100) |
-| \`MAX_HISTORY\` | \`30\` | Jumlah artikel yang disimpan di riwayat & ditampilkan di README |
+| \`MAX_HISTORY\` | \`30\` | Jumlah artikel yang disimpan di riwayat & ditampilkan di README (maks 100) |
 
 ---
 
 <div align="center">
 
-Dibuat dengan ❤️ oleh [RusdiEneri](https://github.com/RusdiEneri) · Sumber data: [WABetaInfo](${SOURCE_URL})
+Dibuat dengan ❤️ oleh [RusdiEneri](https://github.com/RusdiEneri). Sumber data: [WABetaInfo](${SOURCE_URL}).
 
-_README ini dibuat otomatis oleh GitHub Actions — jangan edit manual._
+_README ini dibuat otomatis oleh GitHub Actions. Jangan edit manual._
 
 </div>
 `;
