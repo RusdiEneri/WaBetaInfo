@@ -24,12 +24,6 @@ async function main() {
 
   const categoryMap = new Map(categories.map((c) => [c.id, c]));
 
-  for (const post of feed.posts) {
-    post.categorySlugs = post.categories
-      .map((id) => categoryMap.get(id)?.slug)
-      .filter(Boolean);
-  }
-
   const state = readState();
   const history = readHistory();
   const nowIso = new Date().toISOString();

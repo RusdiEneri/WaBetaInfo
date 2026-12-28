@@ -1,25 +1,9 @@
 import axios from "axios";
-import { API_BASE, CATEGORIES, MAX_HISTORY } from "./config.js";
+import { API_BASE, CATEGORIES, CATEGORY_SLUGS, MAX_HISTORY } from "./config.js";
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-const FIELDS = [
-  "id",
-  "date",
-  "date_gmt",
-  "modified",
-  "modified_gmt",
-  "slug",
-  "link",
-  "title",
-  "excerpt",
-  "categories",
-  "author",
-  "yoast_head_json.og_image",
-  "yoast_head_json.description",
-  "yoast_head_json.twitter_misc",
-  "yoast_head_json.author",
-].join(",");
+const FIELDS = ["ID", "date", "modified", "slug", "URL", "title", "excerpt", "categories", "attachments", "content"].join(",");
 
 const NAMED_ENTITIES = {
   amp: "&",
@@ -65,37 +49,43 @@ const cleanExcerpt = (html) =>
     .replace(/\s*…$/, "…")
     .trim();
 
-const parseReadingTime = (value) => {
-  const match = String(value || "").match(/(\d+)/);
-  return match ? Number(match[1]) : null;
+// WordPress.com mengirim date dengan offset (+00:00), jadi bisa diparse langsung
+const toIso = (value) => {
+  const ms = Date.parse(value || "");
+  return Number.isNaN(ms) ? "" : new Date(ms).toISOString();
 };
 
-// date_gmt dari WordPress tidak menyertakan suffix "Z".
-// Tanpa normalisasi ini, hasil format waktu berbeda antara mesin lokal dan runner CI (UTC).
-const toUtcIso = (value) => {
-  const text = String(value || "").trim();
-  if (!text) return "";
-  return /[zZ]$|[+-]\d{2}:?\d{2}$/.test(text) ? text : `${text}Z`;
+const pickImage = (post) => {
+  const images = Object.values(post.attachments || {}).filter((a) => String(a.mime_type || "").startsWith("image/"));
+  if (images[0]?.URL) return images[0].URL;
+
+  // Sebagian artikel tidak punya lampiran, gambarnya hanya tertanam di konten
+  const match = String(post.content || "").match(/<img[^>]+src="([^"]+)"/i);
+  return match ? decodeEntities(match[1]) : "";
+};
+
+const readingTime = (content) => {
+  const words = stripHtml(content).split(/\s+/).filter(Boolean).length;
+  return words > 0 ? Math.max(1, Math.round(words / 200)) : null;
 };
 
 export function normalizePost(post) {
-  const yoast = post.yoast_head_json || {};
-  const image = yoast.og_image?.[0];
+  const categories = Object.values(post.categories || {});
 
   return {
-    id: post.id,
+    id: post.ID,
     slug: post.slug || "",
-    link: post.link || "",
-    title: stripHtml(post.title?.rendered || ""),
-    excerpt: cleanExcerpt(post.excerpt?.rendered || ""),
-    description: stripHtml(yoast.description || ""),
-    image: image?.url || "",
-    publishedAt: toUtcIso(post.date_gmt || post.date),
-    modifiedAt: toUtcIso(post.modified_gmt || post.modified),
-    categories: Array.isArray(post.categories) ? post.categories : [],
-    categorySlugs: [],
-    author: stripHtml(yoast.author || ""),
-    readingTime: parseReadingTime(yoast.twitter_misc?.["Est. reading time"]),
+    link: post.URL || "",
+    title: stripHtml(post.title || ""),
+    excerpt: cleanExcerpt(post.excerpt || ""),
+    description: cleanExcerpt(post.excerpt || ""),
+    image: pickImage(post),
+    publishedAt: toIso(post.date),
+    modifiedAt: toIso(post.modified || post.date),
+    categories: categories.map((c) => Number(c.ID)),
+    categorySlugs: categories.map((c) => c.slug).filter(Boolean),
+    author: stripHtml(post.author?.name || "WABetaInfo"),
+    readingTime: readingTime(post.content || ""),
   };
 }
 
@@ -106,11 +96,9 @@ async function request(url, params, maxRetries = 4) {
         params,
         timeout: 25000,
         headers: {
-          // UA browser dipakai karena Cloudflare memblokir UA bot (403)
           "User-Agent":
             "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-          Accept: "application/json, text/plain, */*",
-          "Accept-Language": "en-US,en;q=0.9",
+          Accept: "application/json",
         },
       });
     } catch (err) {
@@ -131,44 +119,43 @@ async function request(url, params, maxRetries = 4) {
 }
 
 export async function fetchCategories() {
-  const res = await request(`${API_BASE}/categories`, {
-    per_page: 100,
-    _fields: "id,name,slug,count,parent",
+  const res = await request(`${API_BASE}/categories/`, {
+    number: 100,
+    fields: "ID,name,slug,post_count,parent",
   });
 
-  if (!Array.isArray(res.data)) {
+  if (!Array.isArray(res.data?.categories)) {
     throw new Error("Struktur data kategori dari API tidak valid");
   }
 
-  return res.data.map((c) => ({
-    id: Number(c.id),
+  return res.data.categories.map((c) => ({
+    id: Number(c.ID),
     name: c.name || "",
     slug: c.slug || "",
-    count: Number(c.count) || 0,
+    count: Number(c.post_count) || 0,
     parent: Number(c.parent) || 0,
   }));
 }
 
 export async function fetchPosts() {
   const params = {
-    per_page: MAX_HISTORY,
-    orderby: "date",
-    order: "desc",
-    _fields: FIELDS,
+    number: MAX_HISTORY,
+    fields: FIELDS,
   };
 
-  if (CATEGORIES.length > 0) {
-    params.categories = CATEGORIES.join(",");
+  const slugs = CATEGORY_SLUGS.length ? CATEGORY_SLUGS : CATEGORIES;
+  if (slugs.length > 0) {
+    params.category = slugs.join(",");
   }
 
-  const res = await request(`${API_BASE}/posts`, params);
+  const res = await request(`${API_BASE}/posts/`, params);
 
-  if (!Array.isArray(res.data)) {
+  if (!Array.isArray(res.data?.posts)) {
     throw new Error("Struktur data postingan dari API tidak valid");
   }
 
   return {
-    posts: res.data.map(normalizePost),
-    total: Number(res.headers?.["x-wp-total"]) || res.data.length,
+    posts: res.data.posts.map(normalizePost),
+    total: Number(res.data.found) || res.data.posts.length,
   };
 }

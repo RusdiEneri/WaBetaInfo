@@ -5,10 +5,10 @@
     "link": "https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-for-recent-chat-media-on-android/",
     "title": "WhatsApp is rolling out a hub for recent chat media on Android",
     "excerpt": "WhatsApp is introducing a new section where users can catch up on the media they recently received in their chats and groups. Since users can receive many photos, videos, and links, WhatsApp wants to help them find the most recent files in the same section. This update makes it easier for users to recover recent…",
-    "description": "With the WhatsApp beta for Android 2.27.2.1 update from Google Play, WhatsApp is rolling out a new hub to find recent media files.",
+    "description": "WhatsApp is introducing a new section where users can catch up on the media they recently received in their chats and groups. Since users can receive many photos, videos, and links, WhatsApp wants to help them find the most recent files in the same section. This update makes it easier for users to recover recent…",
     "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_MEDIA_HUB_SHARED_WITH_YOU_FEATURE_ANDROID.webp",
-    "publishedAt": "2026-12-28T00:00:05Z",
-    "modifiedAt": "2026-12-28T00:00:05Z",
+    "publishedAt": "2026-12-28T00:00:05.000Z",
+    "modifiedAt": "2026-12-28T00:00:05.000Z",
     "categories": [
       16
     ],
@@ -18,8 +18,8 @@
     "author": "WABetaInfo",
     "readingTime": 4,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "cb05826e7e17d5973ce5ac13b7bfe5452ff9053e"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "81fa08470f2357214906156a7d5dd4b17209d1bf"
   },
   {
     "id": 51031,
@@ -27,10 +27,10 @@
     "link": "https://wabetainfo.com/whatsapp-is-updating-end-to-end-encryption-for-quantum-safety/",
     "title": "WhatsApp is updating end-to-end encryption for quantum safety",
     "excerpt": "WhatsApp protects messages and calls with end-to-end encryption, and the company is now updating the algorithm for future quantum computers. With post-quantum encryption, WhatsApp can secure communication to resist attacks from quantum computers that may become powerful enough to break today’s algorithms. WhatsApp is making post-quantum encryption available by default, so users don’t need to…",
-    "description": "WhatsApp is rolling out post-quantum support for end-to-end encryption on Android, iOS, and Web to resist future quantum computers.",
+    "description": "WhatsApp protects messages and calls with end-to-end encryption, and the company is now updating the algorithm for future quantum computers. With post-quantum encryption, WhatsApp can secure communication to resist attacks from quantum computers that may become powerful enough to break today’s algorithms. WhatsApp is making post-quantum encryption available by default, so users don’t need to…",
     "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_END_TO_END_ENCRYPTION_AUTOMATIC_VERIFICATION_FEATURE_ANDROID_IOS.webp",
-    "publishedAt": "2026-12-27T00:00:07Z",
-    "modifiedAt": "2026-12-27T00:06:05Z",
+    "publishedAt": "2026-12-27T00:00:07.000Z",
+    "modifiedAt": "2026-12-27T00:06:05.000Z",
     "categories": [
       16,
       19,
@@ -44,8 +44,8 @@
     "author": "WABetaInfo",
     "readingTime": 5,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "55efdd4ca5508295f0e560e6415548990f6018b1"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "540dff4387a73c6d7b6d2f58cd32b0fbc27ce418"
   },
   {
     "id": 51015,
@@ -53,10 +53,10 @@
     "link": "https://wabetainfo.com/whatsapp-is-testing-group-status-permissions-on-android/",
     "title": "WhatsApp is testing group status permissions on Android",
     "excerpt": "WhatsApp is working on a new feature that lets admins decide who can share status updates in their group chats. At the moment, everyone can share a status update with other members. To prevent too many status updates in large groups, WhatsApp will give admins the permission to limit who can share them.",
-    "description": "With the WhatsApp beta for Android 2.27.1.9 update from Google Play, WhatsApp is working on status permissions for admins in group chats.",
+    "description": "WhatsApp is working on a new feature that lets admins decide who can share status updates in their group chats. At the moment, everyone can share a status update with other members. To prevent too many status updates in large groups, WhatsApp will give admins the permission to limit who can share them.",
     "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_SHARE_GROUP_STATUS_UPDATES_PERMISSION_FEATURE_ANDROID.webp",
-    "publishedAt": "2026-12-26T00:00:04Z",
-    "modifiedAt": "2026-12-26T00:08:54Z",
+    "publishedAt": "2026-12-26T00:00:04.000Z",
+    "modifiedAt": "2026-12-26T00:08:54.000Z",
     "categories": [
       16
     ],
@@ -66,8 +66,8 @@
     "author": "WABetaInfo",
     "readingTime": 4,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "d87960b51da0b87114cde9aee2ef5ac21ac889f4"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "0561999a2e159cf16ba2314c4cc664378b55c87e"
   },
   {
     "id": 50998,
@@ -75,10 +75,10 @@
     "link": "https://wabetainfo.com/whatsapp-introduces-festive-updates-for-the-chat-interface-on-ios/",
     "title": "WhatsApp introduces festive updates for the chat interface on iOS",
     "excerpt": "WhatsApp is rolling out a new full-screen animation when users send the Snowflake emoji. The snow falls from the top of the chat to cover the conversation screen. WhatsApp is also bringing back the Party Popper emoji to the reaction tray.",
-    "description": "With the WhatsApp beta for iOS 26.49.10.71 update from TestFlight, WhatsApp is rolling out festive animations for chats during the holidays.",
+    "description": "WhatsApp is rolling out a new full-screen animation when users send the Snowflake emoji. The snow falls from the top of the chat to cover the conversation screen. WhatsApp is also bringing back the Party Popper emoji to the reaction tray.",
     "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_FESTIVE_LOOK_CHAT_SCREEN_IOS.webp",
-    "publishedAt": "2026-12-25T12:37:28Z",
-    "modifiedAt": "2026-12-25T12:37:28Z",
+    "publishedAt": "2026-12-25T12:37:28.000Z",
+    "modifiedAt": "2026-12-25T12:37:28.000Z",
     "categories": [
       19
     ],
@@ -88,8 +88,8 @@
     "author": "WABetaInfo",
     "readingTime": 3,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "e7d779a894d5458ed6ced34bc1dc8cbbbc69eabf"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "a0f62e38739babfdb40d5790fc5b5a824c754787"
   },
   {
     "id": 50997,
@@ -97,10 +97,10 @@
     "link": "https://wabetainfo.com/whatsapp-launches-a-festive-look-for-chats-on-android/",
     "title": "WhatsApp launches a festive look for chats on Android",
     "excerpt": "WhatsApp is bringing a festive look to the chat interface for the holiday season. By sending the Snowflake emoji, WhatsApp shows a full-screen animation of snow falling from the top of the screen. WhatsApp is also adding the Party Popper emoji to the reaction tray to make it easier to find.",
-    "description": "With the WhatsApp beta for Android 2.27.1.8 update from Google Play, WhatsApp is rolling out festive features for chats during the holidays.",
+    "description": "WhatsApp is bringing a festive look to the chat interface for the holiday season. By sending the Snowflake emoji, WhatsApp shows a full-screen animation of snow falling from the top of the screen. WhatsApp is also adding the Party Popper emoji to the reaction tray to make it easier to find.",
     "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_FESTIVE_LOOK_CHAT_SCREEN_ANDROID.webp",
-    "publishedAt": "2026-12-25T00:00:08Z",
-    "modifiedAt": "2026-12-25T00:00:08Z",
+    "publishedAt": "2026-12-25T00:00:08.000Z",
+    "modifiedAt": "2026-12-25T00:00:08.000Z",
     "categories": [
       16
     ],
@@ -108,10 +108,10 @@
       "android"
     ],
     "author": "WABetaInfo",
-    "readingTime": 4,
+    "readingTime": 3,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "79d70380c51564f9fb7f76daccb5e22ceb6067b5"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "571afcd7ce5ed1911ea0a3863e6668e157441bc2"
   },
   {
     "id": 50970,
@@ -119,10 +119,10 @@
     "link": "https://wabetainfo.com/whatsapp-is-rolling-out-post-quantum-encryption-for-messages/",
     "title": "WhatsApp is rolling out post-quantum encryption for messages",
     "excerpt": "WhatsApp is introducing a new layer of protection against future quantum computers on Android, iOS, and Web. WhatsApp is adding this protection to end-to-end encryption, and it does not replace the security that already protects messages. Users do not need to enable new options to apply this new layer of security.",
-    "description": "WhatsApp is rolling out a post-quantum encryption layer to protect chats against future quantum computers on Android, iOS, and Web.",
+    "description": "WhatsApp is introducing a new layer of protection against future quantum computers on Android, iOS, and Web. WhatsApp is adding this protection to end-to-end encryption, and it does not replace the security that already protects messages. Users do not need to enable new options to apply this new layer of security.",
     "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_END_TO_END_ENCRYPTION_AUTOMATIC_VERIFICATION_FEATURE_ANDROID_IOS.webp",
-    "publishedAt": "2026-12-24T00:00:07Z",
-    "modifiedAt": "2026-12-24T00:00:07Z",
+    "publishedAt": "2026-12-24T00:00:07.000Z",
+    "modifiedAt": "2026-12-24T00:00:07.000Z",
     "categories": [
       16,
       19,
@@ -136,8 +136,8 @@
     "author": "WABetaInfo",
     "readingTime": 4,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "7714e172ea0167519841a02e2c0d15b2e86af9ba"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "883b9b3785bb9a278ef72cbdb41c1fa1d660fbaf"
   },
   {
     "id": 50956,
@@ -145,10 +145,10 @@
     "link": "https://wabetainfo.com/whatsapp-is-rolling-out-a-tool-to-schedule-messages-on-android/",
     "title": "WhatsApp is rolling out a tool to schedule messages on Android",
     "excerpt": "WhatsApp is bringing a new shortcut to the redesigned chat bar to quickly schedule messages. This feature lets users set a message as scheduled directly from the message composer. Users can also adjust the message after they set it as scheduled.",
-    "description": "With the WhatsApp beta for Android 2.27.1.6 update from Google Play, WhatsApp is rolling out a shortcut to schedule messages in the chat bar.",
-    "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_NEW_SHORTCUT_TO_SCHEDULE_MESSAGES_CHAT_BAR_FEATURE_ANDROID.webp",
-    "publishedAt": "2026-12-23T00:00:32Z",
-    "modifiedAt": "2026-12-23T02:37:12Z",
+    "description": "WhatsApp is bringing a new shortcut to the redesigned chat bar to quickly schedule messages. This feature lets users set a message as scheduled directly from the message composer. Users can also adjust the message after they set it as scheduled.",
+    "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_SCHEDULED_MESSAGES_TOOL_CHAT_BAR_FEATURE_ANDROID.webp",
+    "publishedAt": "2026-12-23T00:00:32.000Z",
+    "modifiedAt": "2026-12-23T02:37:12.000Z",
     "categories": [
       16
     ],
@@ -158,8 +158,8 @@
     "author": "WABetaInfo",
     "readingTime": 4,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "246a3809549dea790cb648cbe5b2734cc4965d6e"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "bc37c17af6508bf54854a7d4da5f509fe30e055a"
   },
   {
     "id": 50948,
@@ -167,10 +167,10 @@
     "link": "https://wabetainfo.com/whatsapp-is-rolling-out-a-feature-to-loop-short-videos-on-android/",
     "title": "WhatsApp is rolling out a feature to loop short videos on Android",
     "excerpt": "WhatsApp is introducing a feature that lets users decide whether the app can automatically replay short videos. With this functionality, users can decide what happens when a short video ends. The update is available for videos users watch in their chats, groups, and channels.",
-    "description": "With the WhatsApp beta for Android 2.27.1.5 update from Google Play, WhatsApp is rolling out automatic replay for short videos in chats.",
+    "description": "WhatsApp is introducing a feature that lets users decide whether the app can automatically replay short videos. With this functionality, users can decide what happens when a short video ends. The update is available for videos users watch in their chats, groups, and channels.",
     "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_LOOP_SHORT_VIDEOS_FEATURE_ANDROID.webp",
-    "publishedAt": "2026-12-22T00:01:00Z",
-    "modifiedAt": "2026-12-22T00:01:00Z",
+    "publishedAt": "2026-12-22T00:01:00.000Z",
+    "modifiedAt": "2026-12-22T00:01:00.000Z",
     "categories": [
       16
     ],
@@ -178,10 +178,10 @@
       "android"
     ],
     "author": "WABetaInfo",
-    "readingTime": 4,
+    "readingTime": 3,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "7d5424d9e1b8d7764d8539126bd32476863de083"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "27a19fb57e8e97d976aca86eb4ed494588defaab"
   },
   {
     "id": 50923,
@@ -189,10 +189,10 @@
     "link": "https://wabetainfo.com/whatsapp-is-rolling-out-email-reminders-on-android-and-ios/",
     "title": "WhatsApp is rolling out email reminders on Android and iOS",
     "excerpt": "WhatsApp is introducing a feature that sends users a report about missed activity by email. The report informs users when they have unread messages, missed calls, or new groups waiting for them. We completed independent research to explain how this feature works.",
-    "description": "WhatsApp is rolling out email reminders on Android and iOS to inform users about missed messages, calls, and new groups they were added to.",
+    "description": "WhatsApp is introducing a feature that sends users a report about missed activity by email. The report informs users when they have unread messages, missed calls, or new groups waiting for them. We completed independent research to explain how this feature works.",
     "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_NEW_EMAIL_REMINDERS_FEATURE_ANDROID_IOS.webp",
-    "publishedAt": "2026-12-21T00:00:04Z",
-    "modifiedAt": "2026-12-21T10:21:08Z",
+    "publishedAt": "2026-12-21T00:00:04.000Z",
+    "modifiedAt": "2026-12-21T10:21:08.000Z",
     "categories": [
       16,
       19
@@ -204,8 +204,8 @@
     "author": "WABetaInfo",
     "readingTime": 4,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "fb1e90ecb8ead64382e209b42d55eed982675812"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "500a2340adb568e7096104b324bd35ce78b13753"
   },
   {
     "id": 50914,
@@ -213,10 +213,10 @@
     "link": "https://wabetainfo.com/whatsapp-introduces-instant-photos-and-videos-on-android/",
     "title": "WhatsApp introduces instant photos and videos on Android",
     "excerpt": "WhatsApp is rolling out a feature that allows users in a few countries to share instant photos and videos. After choosing the chat where they want to send them, users can select a filter and send the Zap, the name WhatsApp uses for this feature. A Zap disappears after 24 hours, and users cannot take…",
-    "description": "WhatsApp is rolling out Zaps on Android beta, a feature that lets users share instant photos and videos with their chats and groups.",
+    "description": "WhatsApp is rolling out a feature that allows users in a few countries to share instant photos and videos. After choosing the chat where they want to send them, users can select a filter and send the Zap, the name WhatsApp uses for this feature. A Zap disappears after 24 hours, and users cannot take…",
     "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_WHATSAPP_ZAP_FEATURE_ANDROID.webp",
-    "publishedAt": "2026-12-20T00:00:06Z",
-    "modifiedAt": "2026-12-20T00:00:06Z",
+    "publishedAt": "2026-12-20T00:00:06.000Z",
+    "modifiedAt": "2026-12-20T00:00:06.000Z",
     "categories": [
       16,
       19,
@@ -228,10 +228,10 @@
       "news"
     ],
     "author": "WABetaInfo",
-    "readingTime": 5,
+    "readingTime": 6,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "b303dff6b4b945665f783bae3f4d76479d11bb93"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "3dc7bda4cff868f21c604404510bb0c1cbffacf4"
   },
   {
     "id": 50856,
@@ -239,10 +239,10 @@
     "link": "https://wabetainfo.com/whatsapp-is-rolling-out-a-redesigned-emoji-keyboard-on-android/",
     "title": "WhatsApp is rolling out a redesigned emoji keyboard on Android",
     "excerpt": "WhatsApp is bringing a more organized look to the emoji, GIF, and sticker keyboard. With the new design, WhatsApp is replacing the search button with a search bar, and users can now find the keyboard switcher at the bottom of the screen. The update makes the new keyboard more modern and intuitive to use.",
-    "description": "With the WhatsApp beta for Android 2.27.1.3 update from Google Play, WhatsApp is rolling out redesigned emoji, GIF, and sticker keyboards.",
+    "description": "WhatsApp is bringing a more organized look to the emoji, GIF, and sticker keyboard. With the new design, WhatsApp is replacing the search button with a search bar, and users can now find the keyboard switcher at the bottom of the screen. The update makes the new keyboard more modern and intuitive to use.",
     "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_REDESIGNED_EMOJI_GIF_STICKER_KEYBOARD_FEATURE_ANDROID.webp",
-    "publishedAt": "2026-12-19T00:00:05Z",
-    "modifiedAt": "2026-12-19T00:00:05Z",
+    "publishedAt": "2026-12-19T00:00:05.000Z",
+    "modifiedAt": "2026-12-19T00:00:05.000Z",
     "categories": [
       16
     ],
@@ -252,8 +252,8 @@
     "author": "WABetaInfo",
     "readingTime": 4,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "fac26cfcb6b853a3f61e8cfff0db4a34149fc414"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "19096fea0ee19ea42ce211e546e1c1bf8d718572"
   },
   {
     "id": 50891,
@@ -261,10 +261,10 @@
     "link": "https://wabetainfo.com/whatsapp-is-rolling-out-a-redesigned-chat-bar-on-ios/",
     "title": "WhatsApp is rolling out a redesigned chat bar on iOS",
     "excerpt": "WhatsApp is finally introducing a new design for the chat bar to make it more modern. WhatsApp brings message actions and the text field together in the new chat bar. This update makes it easier for users to write and read their messages with a wider text field.",
-    "description": "With the WhatsApp beta for iOS 26.49.10.70 update from TestFlight, WhatsApp is rolling out a new design for the chat bar.",
+    "description": "WhatsApp is finally introducing a new design for the chat bar to make it more modern. WhatsApp brings message actions and the text field together in the new chat bar. This update makes it easier for users to write and read their messages with a wider text field.",
     "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_REDESIGNED_CHAT_BAR_FEATURE_IOS.webp",
-    "publishedAt": "2026-12-18T00:00:03Z",
-    "modifiedAt": "2026-12-18T00:05:50Z",
+    "publishedAt": "2026-12-18T00:00:03.000Z",
+    "modifiedAt": "2026-12-18T00:05:50.000Z",
     "categories": [
       19
     ],
@@ -274,8 +274,8 @@
     "author": "WABetaInfo",
     "readingTime": 4,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "5955517da9b04897ce54f17c59efa88711658489"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "34f5d9218ccabb78155c38c7774091c6ed2698f2"
   },
   {
     "id": 50874,
@@ -283,10 +283,10 @@
     "link": "https://wabetainfo.com/whatsapp-introduces-chat-themes-for-the-new-year-on-ios/",
     "title": "WhatsApp introduces chat themes for the New Year on iOS",
     "excerpt": "WhatsApp is rolling out new festive chat themes to celebrate 2027. These themes are available within the chat theme screen, and users can choose to set them for their own chats or share them with other participants. Some users may also see themes that WhatsApp designed with third-party collaborations.",
-    "description": "With the WhatsApp beta for iOS 26.48.10.72 update from TestFlight, WhatsApp is rolling out new chat themes to celebrate the New Year.",
+    "description": "WhatsApp is rolling out new festive chat themes to celebrate 2027. These themes are available within the chat theme screen, and users can choose to set them for their own chats or share them with other participants. Some users may also see themes that WhatsApp designed with third-party collaborations.",
     "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_2027_CHAT_THEMES_IOS.webp",
-    "publishedAt": "2026-12-17T08:28:42Z",
-    "modifiedAt": "2026-12-17T08:28:42Z",
+    "publishedAt": "2026-12-17T08:28:42.000Z",
+    "modifiedAt": "2026-12-17T08:28:42.000Z",
     "categories": [
       19
     ],
@@ -294,10 +294,10 @@
       "ios"
     ],
     "author": "WABetaInfo",
-    "readingTime": 4,
+    "readingTime": 3,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "13b5e462f2c73e9d0fb96c723118ef014ebbc6b9"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "cbf1fde28d40f7f0616158fa8e119dcd71dc8258"
   },
   {
     "id": 50873,
@@ -305,10 +305,10 @@
     "link": "https://wabetainfo.com/whatsapp-is-rolling-out-new-chat-themes-for-2027-on-android/",
     "title": "WhatsApp is rolling out new chat themes for 2027 on Android",
     "excerpt": "WhatsApp is introducing a new festive update for chat themes to celebrate the new year. WhatsApp is rolling out two new themes that bring a festive look to chats for the start of 2027. Some users may also see themes that WhatsApp created with third-party collaborations.",
-    "description": "With the WhatsApp beta for Android 2.26.49.9 update from Google Play, WhatsApp is rolling out new festive chat themes for 2027.",
+    "description": "WhatsApp is introducing a new festive update for chat themes to celebrate the new year. WhatsApp is rolling out two new themes that bring a festive look to chats for the start of 2027. Some users may also see themes that WhatsApp created with third-party collaborations.",
     "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_2027_CHAT_THEMES_ANDROID.webp",
-    "publishedAt": "2026-12-17T00:00:05Z",
-    "modifiedAt": "2026-12-17T00:00:05Z",
+    "publishedAt": "2026-12-17T00:00:05.000Z",
+    "modifiedAt": "2026-12-17T00:00:05.000Z",
     "categories": [
       16
     ],
@@ -318,8 +318,8 @@
     "author": "WABetaInfo",
     "readingTime": 4,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "9f878ab7cd6fe6c790aff0a2c38bc14e0271bbd4"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "6ea788013a86374e7d14d2a6f5d8b1dcc2f8b145"
   },
   {
     "id": 50863,
@@ -327,10 +327,10 @@
     "link": "https://wabetainfo.com/whatsapp-is-rolling-out-zaps-for-photos-and-videos-on-android/",
     "title": "WhatsApp is rolling out Zaps for photos and videos on Android",
     "excerpt": "WhatsApp is introducing a feature that lets a limited number of users share instant photos and videos. Users can choose the chat where they want to open the camera, select a filter, and send the Zap. WhatsApp also prevents users from taking screenshots, and they can replay Zaps as many times as they want.",
-    "description": "With the WhatsApp beta for Android 2.26.49.8 update from Google Play, WhatsApp is rolling out Zaps to share instant photos and videos.",
+    "description": "WhatsApp is introducing a feature that lets a limited number of users share instant photos and videos. Users can choose the chat where they want to open the camera, select a filter, and send the Zap. WhatsApp also prevents users from taking screenshots, and they can replay Zaps as many times as they want.",
     "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_WHATSAPP_ZAP_FEATURE_ANDROID.webp",
-    "publishedAt": "2026-12-16T00:00:05Z",
-    "modifiedAt": "2026-12-16T08:36:04Z",
+    "publishedAt": "2026-12-16T00:00:05.000Z",
+    "modifiedAt": "2026-12-16T08:36:04.000Z",
     "categories": [
       16
     ],
@@ -340,8 +340,8 @@
     "author": "WABetaInfo",
     "readingTime": 4,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "0f60d9e0a92a0531c15f0df296d067ca0666e4e7"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "83259753a2cd891cd632d41b8cb947fa09752cb4"
   },
   {
     "id": 50840,
@@ -349,10 +349,10 @@
     "link": "https://wabetainfo.com/whatsapp-is-rolling-out-a-call-screening-update-on-android/",
     "title": "WhatsApp is rolling out a call screening update on Android",
     "excerpt": "WhatsApp is introducing an important update for the feature that silences calls from unknown phone numbers. The update brings a new option to let users choose between a normal ring, call screening, and silence. With call screening, WhatsApp asks the caller why they are calling, and users can read the response before they answer.",
-    "description": "With the WhatsApp beta for Android 2.26.49.7 update from Google Play, WhatsApp is rolling out call screening for unknown phone numbers.",
-    "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_NEW_CALL_SCREENING_WITH_LANGUAGE_PACKS_FEATURE_ANDROID.webp",
-    "publishedAt": "2026-12-15T00:00:12Z",
-    "modifiedAt": "2026-12-15T00:07:18Z",
+    "description": "WhatsApp is introducing an important update for the feature that silences calls from unknown phone numbers. The update brings a new option to let users choose between a normal ring, call screening, and silence. With call screening, WhatsApp asks the caller why they are calling, and users can read the response before they answer.",
+    "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_NEW_CALL_SCREENING_FEATURE_ANDROID.webp",
+    "publishedAt": "2026-12-15T00:00:12.000Z",
+    "modifiedAt": "2026-12-15T00:07:18.000Z",
     "categories": [
       16
     ],
@@ -362,8 +362,8 @@
     "author": "WABetaInfo",
     "readingTime": 4,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "8ef8da9474562b4b378bdcd3c50116b83ad958b3"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "c8cef32cb04c5d0cc3eccdf765839774e9719751"
   },
   {
     "id": 50791,
@@ -371,10 +371,10 @@
     "link": "https://wabetainfo.com/whatsapp-is-rolling-out-calendar-plug-ins-for-calls-on-ios/",
     "title": "WhatsApp is rolling out calendar plug-ins for calls on iOS",
     "excerpt": "With the latest update, WhatsApp is introducing a feature that allows users to connect the app to Google Calendar and Microsoft Outlook. WhatsApp released two plug-ins to let users attach a call link to a calendar event. Users who receive the event can join the call, even without a WhatsApp account.",
-    "description": "With the WhatsApp beta for iOS 26.48.10.71 update from TestFlight, WhatsApp is rolling out calendar extensions to schedule calls.",
+    "description": "With the latest update, WhatsApp is introducing a feature that allows users to connect the app to Google Calendar and Microsoft Outlook. WhatsApp released two plug-ins to let users attach a call link to a calendar event. Users who receive the event can join the call, even without a WhatsApp account.",
     "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_CALENDAR_INTEGRATIONS_FEATURE_IOS.webp",
-    "publishedAt": "2026-12-14T14:00:04Z",
-    "modifiedAt": "2026-12-17T00:01:51Z",
+    "publishedAt": "2026-12-14T14:00:04.000Z",
+    "modifiedAt": "2026-12-17T00:01:51.000Z",
     "categories": [
       19
     ],
@@ -384,8 +384,8 @@
     "author": "WABetaInfo",
     "readingTime": 4,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "7ac62f614a353729ae867d60402863644da09569"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "e57377afe019155146a2c0424ec6d96f9038b018"
   },
   {
     "id": 50790,
@@ -393,10 +393,10 @@
     "link": "https://wabetainfo.com/whatsapp-is-rolling-out-calendar-integrations-on-android/",
     "title": "WhatsApp is rolling out calendar integrations on Android",
     "excerpt": "WhatsApp is introducing a feature that lets users plan their calls from the calendar app. Users can add a call link to an event from Google Calendar or Outlook, and others can also join without a WhatsApp account. With a plug-in, users can connect the calendar app for scheduling calls and manage meetings in the…",
-    "description": "With the WhatsApp beta for Android 2.26.49.6 update, WhatsApp is rolling out call connections with Google Calendar and Microsoft Outlook.",
+    "description": "WhatsApp is introducing a feature that lets users plan their calls from the calendar app. Users can add a call link to an event from Google Calendar or Outlook, and others can also join without a WhatsApp account. With a plug-in, users can connect the calendar app for scheduling calls and manage meetings in the…",
     "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_CALENDAR_INTEGRATIONS_FEATURE_ANDROID.webp",
-    "publishedAt": "2026-12-14T00:00:04Z",
-    "modifiedAt": "2026-12-19T21:18:06Z",
+    "publishedAt": "2026-12-14T00:00:04.000Z",
+    "modifiedAt": "2026-12-19T21:18:06.000Z",
     "categories": [
       16
     ],
@@ -406,8 +406,8 @@
     "author": "WABetaInfo",
     "readingTime": 4,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "7cc7e2c284d3efb1aafe561981b3d7a24e328466"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "a712f61f08ca46cc71b6ed74a13adc91b531a63c"
   },
   {
     "id": 50812,
@@ -415,10 +415,10 @@
     "link": "https://wabetainfo.com/whatsapp-introduces-a-new-design-for-the-chat-bar-on-android/",
     "title": "WhatsApp introduces a new design for the chat bar on Android",
     "excerpt": "WhatsApp is rolling out a new interface for the chat screen. Now, the chat interface features a new design for the message composer. The new design makes the chat bar more modern by adding tools to record voice notes and send messages into it.",
-    "description": "WhatsApp is rolling out a new design for the chat bar to Android beta testers by making the text field larger and more modern.",
+    "description": "WhatsApp is rolling out a new interface for the chat screen. Now, the chat interface features a new design for the message composer. The new design makes the chat bar more modern by adding tools to record voice notes and send messages into it.",
     "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_NEW_MESSAGE_CHAT_BAR_DESIGN_FEATURE_ANDROID.webp",
-    "publishedAt": "2026-12-13T00:00:05Z",
-    "modifiedAt": "2026-12-13T00:00:05Z",
+    "publishedAt": "2026-12-13T00:00:05.000Z",
+    "modifiedAt": "2026-12-13T00:00:05.000Z",
     "categories": [
       16,
       19,
@@ -430,10 +430,10 @@
       "news"
     ],
     "author": "WABetaInfo",
-    "readingTime": 5,
+    "readingTime": 6,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "2be260b944e7f754c88f68a4fc812a30144f386b"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "8573c7a9eb7750d8d8cce09f971b2cb7ae36e923"
   },
   {
     "id": 50799,
@@ -441,10 +441,10 @@
     "link": "https://wabetainfo.com/whatsapp-is-rolling-out-a-redesigned-chat-bar-on-android/",
     "title": "WhatsApp is rolling out a redesigned chat bar on Android",
     "excerpt": "After redesigning the bottom navigation bar, WhatsApp is finally bringing a cleaner look to the chat bar. WhatsApp is making the chat bar wider by revising message tools within the bar. With the new chat bar, WhatsApp may introduce even more features for the message composer in a future update.",
-    "description": "With the WhatsApp beta for Android 2.26.49.5 update from Google Play, WhatsApp is rolling a new interface for the chat bar.",
+    "description": "After redesigning the bottom navigation bar, WhatsApp is finally bringing a cleaner look to the chat bar. WhatsApp is making the chat bar wider by revising message tools within the bar. With the new chat bar, WhatsApp may introduce even more features for the message composer in a future update.",
     "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_REDESIGNED_CHAT_BAR_FEATURE_ANDROID.webp",
-    "publishedAt": "2026-12-12T00:00:04Z",
-    "modifiedAt": "2026-12-12T00:00:04Z",
+    "publishedAt": "2026-12-12T00:00:04.000Z",
+    "modifiedAt": "2026-12-12T00:00:04.000Z",
     "categories": [
       16
     ],
@@ -454,8 +454,8 @@
     "author": "WABetaInfo",
     "readingTime": 4,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "94fb86723ddeaff05bdc246efb4b6d2ebd1b5c58"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "4087e81cb406c64b1239786c23b97fbf350e5aa7"
   },
   {
     "id": 50766,
@@ -463,10 +463,10 @@
     "link": "https://wabetainfo.com/whatsapp-is-rolling-out-support-for-original-quality-media-on-ios/",
     "title": "WhatsApp is rolling out support for original quality media on iOS",
     "excerpt": "WhatsApp is bringing a new option to the quality menu, making it easier for users to share original quality media. Users with a premium subscription can now send original quality media from the drawing editor. WhatsApp is also adding a new option to the download and upload quality settings.",
-    "description": "With the WhatsApp beta for iOS 2.26.48.70 update from TestFlight, WhatsApp is rolling out a feature to share original photos and videos.",
+    "description": "WhatsApp is bringing a new option to the quality menu, making it easier for users to share original quality media. Users with a premium subscription can now send original quality media from the drawing editor. WhatsApp is also adding a new option to the download and upload quality settings.",
     "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_SHARE_ORIGINAL_QUALITY_MEDIA_FEATURE_IOS.webp",
-    "publishedAt": "2026-12-11T09:00:05Z",
-    "modifiedAt": "2026-12-11T09:00:05Z",
+    "publishedAt": "2026-12-11T09:00:05.000Z",
+    "modifiedAt": "2026-12-11T09:00:05.000Z",
     "categories": [
       19
     ],
@@ -476,8 +476,8 @@
     "author": "WABetaInfo",
     "readingTime": 4,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "19defed41e79958cb769d1b8dc15366971a86791"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "d111d0d873be8df13abbd5cee08100d2c38435db"
   },
   {
     "id": 50765,
@@ -485,10 +485,10 @@
     "link": "https://wabetainfo.com/whatsapp-is-rolling-out-original-quality-media-sharing-on-android/",
     "title": "WhatsApp is rolling out original quality media sharing on Android",
     "excerpt": "WhatsApp is introducing a new feature that lets users send original quality photos and videos. With this option, users can share their media files by keeping the maximum resolution from the original item. WhatsApp is adding this feature to the premium plan as one of the exclusive benefits.",
-    "description": "With the WhatsApp beta for Android 2.26.49.4 update from Google Play, WhatsApp is rolling out original quality for photos and videos.",
+    "description": "WhatsApp is introducing a new feature that lets users send original quality photos and videos. With this option, users can share their media files by keeping the maximum resolution from the original item. WhatsApp is adding this feature to the premium plan as one of the exclusive benefits.",
     "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_ORIGINAL_QUALITY_MEDIA_SHARING_FEATURE_ANDROID.webp",
-    "publishedAt": "2026-12-11T00:00:06Z",
-    "modifiedAt": "2026-12-11T00:00:06Z",
+    "publishedAt": "2026-12-11T00:00:06.000Z",
+    "modifiedAt": "2026-12-11T00:00:06.000Z",
     "categories": [
       16
     ],
@@ -498,8 +498,8 @@
     "author": "WABetaInfo",
     "readingTime": 4,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "576475a9416b70d18343b80f275b8db7fee0a353"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "a1dd72f2501c61359f21c3a9cf2ef2918d018c34"
   },
   {
     "id": 50754,
@@ -507,10 +507,10 @@
     "link": "https://wabetainfo.com/whatsapp-is-testing-scheduled-status-updates-on-android/",
     "title": "WhatsApp is testing scheduled status updates on Android",
     "excerpt": "WhatsApp is working on a feature that lets users choose when they want to send their status updates. With this feature, users can decide to plan their status updates ahead. After users choose the date and the audience, WhatsApp schedules the status update automatically.",
-    "description": "With the WhatsApp beta for Android 2.26.49.3 update from Google Play, WhatsApp is working on a feature to let users schedule status updates.",
+    "description": "WhatsApp is working on a feature that lets users choose when they want to send their status updates. With this feature, users can decide to plan their status updates ahead. After users choose the date and the audience, WhatsApp schedules the status update automatically.",
     "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_SCHEDULE_STATUS_UPDATES_MEDIA_FEATURE_ANDROID.webp",
-    "publishedAt": "2026-12-10T00:00:37Z",
-    "modifiedAt": "2026-12-10T00:00:37Z",
+    "publishedAt": "2026-12-10T00:00:37.000Z",
+    "modifiedAt": "2026-12-10T00:00:37.000Z",
     "categories": [
       16
     ],
@@ -520,8 +520,8 @@
     "author": "WABetaInfo",
     "readingTime": 4,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "3986e842afa3f685dc885295b548a0e4df3ce0f2"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "b2ffbb34ee28f5e7b93eaf23d29a4e87e28d727b"
   },
   {
     "id": 50735,
@@ -529,10 +529,10 @@
     "link": "https://wabetainfo.com/whatsapp-is-testing-post-quantum-encryption-on-android/",
     "title": "WhatsApp is testing post-quantum encryption on Android",
     "excerpt": "WhatsApp is preparing a major upgrade to message encryption that will protect chats against attacks from future quantum computers. To show this protection, WhatsApp will display an atom icon within the message bubble. This update will add a new layer of protection against future quantum computers while today’s encryption continues to protect conversations.",
-    "description": "With the WhatsApp beta for Android 2.26.49.2 update from Google Play, WhatsApp is testing post-quantum encryption for messages and calls.",
+    "description": "WhatsApp is preparing a major upgrade to message encryption that will protect chats against attacks from future quantum computers. To show this protection, WhatsApp will display an atom icon within the message bubble. This update will add a new layer of protection against future quantum computers while today’s encryption continues to protect conversations.",
     "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_NEW_POST_QUANTUM_ENCRYPTION_FEATURE_ANDROID.webp",
-    "publishedAt": "2026-12-09T12:58:07Z",
-    "modifiedAt": "2026-12-09T14:04:15Z",
+    "publishedAt": "2026-12-09T12:58:07.000Z",
+    "modifiedAt": "2026-12-09T14:04:15.000Z",
     "categories": [
       16
     ],
@@ -542,8 +542,8 @@
     "author": "WABetaInfo",
     "readingTime": 4,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "d344b319f0f98395577ed015b7b6a8b2a3027e4a"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "8a9f90374e279a401ed0ef1d0b9f76b36337ea85"
   },
   {
     "id": 50716,
@@ -551,10 +551,10 @@
     "link": "https://wabetainfo.com/whatsapp-is-testing-a-feature-to-delete-screenshots-on-android/",
     "title": "WhatsApp is testing a feature to delete screenshots on Android",
     "excerpt": "WhatsApp is working on a new storage tool that lets users find and delete screenshots from their chats. WhatsApp uses a local AI model to identify screenshots and keep them private. The update will make it easier for users to free up storage by reviewing and deleting screenshots from the same interface.",
-    "description": "With the WhatsApp beta for Android 2.26.49.1 update from Google Play, WhatsApp is testing a storage tool to delete screenshots from chats.",
+    "description": "WhatsApp is working on a new storage tool that lets users find and delete screenshots from their chats. WhatsApp uses a local AI model to identify screenshots and keep them private. The update will make it easier for users to free up storage by reviewing and deleting screenshots from the same interface.",
     "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_STORAGE_MANAGEMENT_TOOL_SCREENSHOT_FEATURE_ANDROID.webp",
-    "publishedAt": "2026-12-09T00:00:04Z",
-    "modifiedAt": "2026-12-09T00:11:05Z",
+    "publishedAt": "2026-12-09T00:00:04.000Z",
+    "modifiedAt": "2026-12-09T00:11:05.000Z",
     "categories": [
       16
     ],
@@ -564,8 +564,8 @@
     "author": "WABetaInfo",
     "readingTime": 4,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "d29ca5294da19eca30ad39c1d5ebfc4b08f042e4"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "15670ed0f4cf5bd58d506cfc02ffc24e8e5d30af"
   },
   {
     "id": 50707,
@@ -573,10 +573,10 @@
     "link": "https://wabetainfo.com/whatsapp-announces-scam-alert-on-android-and-ios/",
     "title": "WhatsApp announces Scam Alert on Android and iOS",
     "excerpt": "WhatsApp is rolling out a feature that warns users when a message from an unknown sender contains patterns that scammers use to deceive people. The feature pauses the chat to give users the information they need to decide whether to block the sender or continue the conversation. This feature works on the device, so WhatsApp…",
-    "description": "WhatsApp announces Scam Alert to warn users when a message from an unknown sender shows suspicious patterns on Android and iOS.",
+    "description": "WhatsApp is rolling out a feature that warns users when a message from an unknown sender contains patterns that scammers use to deceive people. The feature pauses the chat to give users the information they need to decide whether to block the sender or continue the conversation. This feature works on the device, so WhatsApp…",
     "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_SCAM_ALERT_FEATURE_ANDROID.webp",
-    "publishedAt": "2026-12-08T11:18:33Z",
-    "modifiedAt": "2026-12-08T11:18:33Z",
+    "publishedAt": "2026-12-08T11:18:33.000Z",
+    "modifiedAt": "2026-12-08T11:18:33.000Z",
     "categories": [
       16,
       19
@@ -588,8 +588,8 @@
     "author": "WABetaInfo",
     "readingTime": 4,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "5b32ef6214bc4993f3db565f02b206e8f5d5124d"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "722ac850aaeb55e2d10ca8e1d7dd82d03cf30ad6"
   },
   {
     "id": 50698,
@@ -597,10 +597,10 @@
     "link": "https://wabetainfo.com/whatsapp-is-testing-a-new-premium-profile-badge-on-android/",
     "title": "WhatsApp is testing a new premium profile badge on Android",
     "excerpt": "WhatsApp is working on a new feature that shows a premium badge in the profile page and the chat info screen. WhatsApp will automatically display the profile badge once users subscribe to the premium plan. This update will give their profile a recognizable mark of their subscription.",
-    "description": "With the WhatsApp beta for Android 2.26.48.8 update from Google Play, WhatsApp is testing a premium profile badge for Plus subscribers.",
+    "description": "WhatsApp is working on a new feature that shows a premium badge in the profile page and the chat info screen. WhatsApp will automatically display the profile badge once users subscribe to the premium plan. This update will give their profile a recognizable mark of their subscription.",
     "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_PROFILE_BADGE_WHATSAPP_PLUS_FEATURE_ANDROID.webp",
-    "publishedAt": "2026-12-08T00:00:08Z",
-    "modifiedAt": "2026-12-08T00:00:08Z",
+    "publishedAt": "2026-12-08T00:00:08.000Z",
+    "modifiedAt": "2026-12-08T00:00:08.000Z",
     "categories": [
       16
     ],
@@ -610,8 +610,8 @@
     "author": "WABetaInfo",
     "readingTime": 4,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "6a9ccc3df16962ee184cec6158576755c9e582f2"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "477892744a46b7dbf5f2f1536788c379f45b7108"
   },
   {
     "id": 50667,
@@ -619,10 +619,10 @@
     "link": "https://wabetainfo.com/whatsapp-is-rolling-out-update-insights-in-channels-on-ios/",
     "title": "WhatsApp is rolling out update insights in channels on iOS",
     "excerpt": "WhatsApp is introducing a feature that lets channel admins get insights for individual updates. Admins can tap and hold any update to open the message menu and access the insights screen. WhatsApp offers insights for views, reactions, forwards, and stars.",
-    "description": "With the WhatsApp beta for iOS 26.47.10.72 update from TestFlight, WhatsApp is rolling out insights for individual channel updates.",
+    "description": "WhatsApp is introducing a feature that lets channel admins get insights for individual updates. Admins can tap and hold any update to open the message menu and access the insights screen. WhatsApp offers insights for views, reactions, forwards, and stars.",
     "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_VIEW_INSIGHTS_CHANNEL_UPDATE_FEATURE_IOS.webp",
-    "publishedAt": "2026-12-07T10:00:04Z",
-    "modifiedAt": "2026-12-07T10:00:04Z",
+    "publishedAt": "2026-12-07T10:00:04.000Z",
+    "modifiedAt": "2026-12-07T10:00:04.000Z",
     "categories": [
       19
     ],
@@ -632,8 +632,8 @@
     "author": "WABetaInfo",
     "readingTime": 4,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "9142b0becb7197e2afeae251df63cb811d9445fc"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "13293655b085394cad56a070800c2bd5301ee67c"
   },
   {
     "id": 50666,
@@ -641,10 +641,10 @@
     "link": "https://wabetainfo.com/whatsapp-is-rolling-out-channel-update-insights-on-android/",
     "title": "WhatsApp is rolling out channel update insights on Android",
     "excerpt": "WhatsApp is rolling out a new feature that lets channel admins check the performance of individual updates. Admins can open the insights screen for a specific update to see certain metrics. This feature allows admins to understand which update their audience appreciates the most.",
-    "description": "With the WhatsApp beta for Android 2.26.48.6 update from Google Play, WhatsApp is rolling out insights for individual channel updates.",
+    "description": "WhatsApp is rolling out a new feature that lets channel admins check the performance of individual updates. Admins can open the insights screen for a specific update to see certain metrics. This feature allows admins to understand which update their audience appreciates the most.",
     "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_NEW_INSIGHTS_CHANNEL_UPDATE_FEATURE_ANDROID.webp",
-    "publishedAt": "2026-12-07T00:00:05Z",
-    "modifiedAt": "2026-12-07T00:00:05Z",
+    "publishedAt": "2026-12-07T00:00:05.000Z",
+    "modifiedAt": "2026-12-07T00:00:05.000Z",
     "categories": [
       16
     ],
@@ -654,8 +654,8 @@
     "author": "WABetaInfo",
     "readingTime": 4,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "34ec169d57c60b9fc901d7d3cbee89f59e11fa92"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "5a33654cb5ad9b506f4042b53c8d7c80ac721c87"
   },
   {
     "id": 50661,
@@ -663,10 +663,10 @@
     "link": "https://wabetainfo.com/whatsapp-is-updating-the-username-key-on-android-and-ios/",
     "title": "WhatsApp is updating the username key on Android and iOS",
     "excerpt": "WhatsApp is rolling out an update to the username key that makes it longer and harder to guess. With this feature, users can now set a username key with 6 characters instead of 4. In addition, they can choose between a numeric and an alphanumeric format. Finally, users can better control who can contact them…",
-    "description": "WhatsApp is rolling out an updated username key with a new 6-character format and an alphanumeric option to make it harder to guess.",
+    "description": "WhatsApp is rolling out an update to the username key that makes it longer and harder to guess. With this feature, users can now set a username key with 6 characters instead of 4. In addition, they can choose between a numeric and an alphanumeric format. Finally, users can better control who can contact them…",
     "image": "https://wabetainfo.com/wp-content/uploads/2026/11/WA_UPDATED_USERNAME_KEY_FEATURE_ANDROID.webp",
-    "publishedAt": "2026-12-06T00:00:08Z",
-    "modifiedAt": "2026-12-06T00:00:08Z",
+    "publishedAt": "2026-12-06T00:00:08.000Z",
+    "modifiedAt": "2026-12-06T00:00:08.000Z",
     "categories": [
       16,
       19,
@@ -680,7 +680,7 @@
     "author": "WABetaInfo",
     "readingTime": 5,
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:01:47.073Z",
-    "fingerprint": "4bbbaf055fb2e54dd8e4e2347b65c6d023725a9e"
+    "updatedAt": "2026-12-28T00:33:56.574Z",
+    "fingerprint": "c824d0190efcb528639038c86ebd08bbdadc1a02"
   }
 ]

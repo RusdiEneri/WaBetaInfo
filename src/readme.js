@@ -146,7 +146,7 @@ export function buildReadme({ history, categories, categoryMap, total, updatedAt
 
   return `# WABetaInfo: Berita & Bocoran WhatsApp Terbaru
 
-> Data berita dan bocoran fitur WhatsApp Beta dari **[WABetaInfo](${SOURCE_URL})**, diambil lewat REST API WordPress situs sumber. README ini diperbarui otomatis oleh **GitHub Actions** setiap 30 menit.
+> Data berita dan bocoran fitur WhatsApp Beta dari **[WABetaInfo](${SOURCE_URL})**, diambil lewat WordPress.com REST API untuk situs sumber. README ini diperbarui otomatis oleh **GitHub Actions** setiap 30 menit.
 
 Update terakhir ${formatDateTime(updatedAt)} WIB. Riwayat memuat ${history.length} dari ${formatNumber(total)} artikel di sumber.
 
@@ -169,10 +169,10 @@ ${historyRows}
 ## Cara Kerja Repository Ini
 
 - Workflow \`.github/workflows/wabetainfo.yml\` berjalan otomatis setiap **30 menit** (serta via \`workflow_dispatch\` / push perubahan workflow, \`src/\`, atau \`package.json\`).
-- \`src/fetchPosts.js\` mengambil data JSON dari REST API WordPress WABetaInfo:
-  - \`GET /wp-json/wp/v2/posts\` untuk artikel terbaru (jumlah mengikuti \`MAX_HISTORY\`, maksimal 100, bisa difilter lewat \`CATEGORIES\`).
-  - \`GET /wp-json/wp/v2/categories\` untuk peta id → nama, slug, dan jumlah artikel per kategori.
-- Setiap artikel dinormalisasi: judul & ringkasan dibersihkan dari tag HTML dan entity, gambar diambil dari \`yoast_head_json.og_image\`, estimasi baca dari \`yoast_head_json.twitter_misc\`.
+- \`src/fetchPosts.js\` mengambil data JSON dari WordPress.com REST API untuk situs WABetaInfo. Endpoint ini menyajikan data yang sama dengan situs asli, tapi tidak diblokir Cloudflare saat dijalankan dari runner GitHub:
+  - \`GET /rest/v1.1/sites/wabetainfo.com/posts/\` untuk artikel terbaru (jumlah mengikuti \`MAX_HISTORY\`, maksimal 100, bisa difilter lewat \`CATEGORIES\`).
+  - \`GET /rest/v1.1/sites/wabetainfo.com/categories/\` untuk peta id, slug, dan jumlah artikel per kategori.
+- Setiap artikel dinormalisasi: judul & ringkasan dibersihkan dari tag HTML dan entity, gambar diambil dari lampiran \`image/*\` atau gambar pertama di dalam konten, estimasi baca dihitung dari jumlah kata.
 - \`src/storage.js\` menyimpan riwayat ke \`data/history.json\` beserta **fingerprint SHA-1** per artikel dan fingerprint snapshot README di \`data/state.json\`.
 - Jika ada artikel baru, artikel lama yang diperbarui, atau perubahan statistik kategori:
   - Artikel baru dikirim ke **Discord webhook** (jika secret \`WEBHOOK_URL\` diisi).
@@ -185,7 +185,7 @@ ${historyRows}
 | Variabel | Default | Keterangan |
 | --- | --- | --- |
 | \`WEBHOOK_URL\` | _(kosong)_ | Discord webhook untuk notifikasi artikel baru (lewati jika kosong) |
-| \`CATEGORIES\` | _(kosong)_ | ID kategori dipisah koma. Kosong = semua kategori. Contoh: \`16,19\` |
+| \`CATEGORIES\` | _(kosong)_ | Slug kategori dipisah koma. Kosong = semua kategori. Contoh: \`android,ios\` |
 | \`MAX_HISTORY\` | \`30\` | Jumlah artikel yang disimpan di riwayat & ditampilkan di README (maks 100) |
 
 Sumber data: [WABetaInfo](${SOURCE_URL}). Dibuat oleh [RusdiEneri](https://github.com/RusdiEneri). README ini dibuat otomatis oleh GitHub Actions, jangan edit manual.
