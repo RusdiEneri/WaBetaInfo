@@ -121,7 +121,8 @@ export function writeHistory(history) {
 
 // Artikel baru mengisi firstSeenAt; pembaruan artikel lama tidak dianggap artikel baru.
 export function mergeHistory(history, posts, nowIso) {
-  const next = history.map((item) => ({ ...item }));  const indexById = new Map(next.map((item, index) => [item.id, index]));
+  const next = history.map((item) => ({ ...item }));
+  const indexById = new Map(next.map((item, index) => [item.id, index]));
   const newPosts = [];
   let touched = false;
 
