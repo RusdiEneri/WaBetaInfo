@@ -1,0 +1,14 @@
+{
+  "name": "wabetainfo-monitor",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Scrape berita & bocoran WhatsApp dari wabetainfo.com ke README + Discord webhook",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.4.0"
+  }
+}

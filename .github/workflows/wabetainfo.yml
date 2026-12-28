@@ -1,0 +1,150 @@
+name: WaBetaInfo Auto Update README
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/wabetainfo.yml"
+      - "src/**"
+      - "package.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Setup Git & SSH Signing
+        env:
+          COMMIT_SIGNING_KEY: ${{ secrets.COMMIT_SIGNING_KEY }}
+        run: |
+          set -euo pipefail
+
+          git config --global user.name "RusdiEneri"
+          git config --global user.email "nuruddinrusydiilham@gmail.com"
+          git config --global pull.rebase true
+
+          # Aktifkan SSH signing hanya jika secret COMMIT_SIGNING_KEY tersedia
+          if [ -n "$COMMIT_SIGNING_KEY" ]; then
+            mkdir -p ~/.ssh
+            printf '%s\n' "$COMMIT_SIGNING_KEY" > ~/.ssh/commit_signing_key
+            chmod 600 ~/.ssh/commit_signing_key
+            git config --global gpg.format ssh
+            git config --global user.signingkey ~/.ssh/commit_signing_key
+            git config --global commit.gpgsign true
+            echo "🔐 SSH commit signing aktif."
+          else
+            echo "ℹ️ Secret COMMIT_SIGNING_KEY kosong -> commit tanpa signature."
+          fi
+
+          git remote set-url origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+
+          BRANCH="${GITHUB_REF_NAME:-main}"
+          echo "Branch: $BRANCH"
+
+          git fetch origin "$BRANCH"
+          git checkout -B "$BRANCH" "origin/$BRANCH"
+
+      - name: Prepare data directory
+        run: |
+          mkdir -p data
+          ls -la
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          package-manager-cache: false
+
+      - name: Install dependencies
+        run: |
+          set -euo pipefail
+          if [ -f package-lock.json ]; then
+            npm ci --no-audit --no-fund
+          else
+            npm install --no-audit --no-fund --no-package-lock
+          fi
+
+      - name: Run WaBetaInfo Monitor
+        env:
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
+          PER_PAGE: "30"
+          MAX_HISTORY: "30"
+        run: node src/index.js
+
+      - name: Check for changes
+        id: changes
+        run: |
+          set -euo pipefail
+
+          git add -A data 2>/dev/null || true
+          if [ -f README.md ]; then git add README.md; fi
+
+          echo "Status perubahan:"
+          git status --short
+
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "✅ Tidak ada perubahan."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "📝 README/data berubah."
+            git diff --cached --stat
+          fi
+
+      - name: Commit and push
+        if: steps.changes.outputs.changed == 'true'
+        run: |
+          set -euo pipefail
+
+          TIMESTAMP=$(TZ=Asia/Jakarta date +"%Y-%m-%d %H:%M:%S WIB")
+
+          # Flag -S hanya dipakai jika commit signing dikonfigurasi
+          SIGN_FLAG=""
+          if [ "$(git config --global --bool commit.gpgsign || true)" = "true" ]; then
+            SIGN_FLAG="-S"
+          fi
+
+          git commit $SIGN_FLAG -m "docs: update berita WABetaInfo - $TIMESTAMP [skip ci]"
+
+          BRANCH="${GITHUB_REF_NAME:-main}"
+
+          for attempt in 1 2 3 4 5; do
+            echo "Push attempt $attempt..."
+
+            if git fetch origin "$BRANCH" && git rebase "origin/$BRANCH"; then
+              if git push origin "$BRANCH"; then
+                echo "✅ Push berhasil."
+                exit 0
+              fi
+            else
+              echo "⚠️ Rebase gagal."
+              git rebase --abort || true
+            fi
+
+            echo "Push gagal, mencoba lagi dalam 10 detik..."
+            sleep 10
+          done
+
+          echo "❌ Push gagal setelah 5 percobaan."
+          exit 1
+
+      - name: No changes
+        if: steps.changes.outputs.changed == 'false'
+        run: |
+          echo "✅ Data WABetaInfo belum berubah. Tidak membuat commit."
