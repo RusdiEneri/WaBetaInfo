@@ -16,9 +16,9 @@ async function main() {
 
   const [categories, feed] = await Promise.all([fetchCategories(), fetchPosts()]);
 
-  // Guard: respons kosong / tidak valid -> jangan menimpa README & state lama
+  // Jangan timpa README atau state lama jika API tidak mengembalikan artikel.
   if (feed.posts.length === 0) {
-    console.log("⚠️ API mengembalikan 0 artikel -> skip run ini (README/state tidak ditimpa).");
+    console.log("API mengembalikan 0 artikel; run dilewati tanpa menimpa README atau state.");
     return;
   }
 
@@ -81,20 +81,20 @@ async function main() {
     });
 
     console.log(
-      `✅ README.md + data diperbarui (${newPosts.length} artikel baru, riwayat ${nextHistory.length}/${feed.total} total artikel).`
+      `README.md dan data diperbarui (${newPosts.length} artikel baru, riwayat ${nextHistory.length}/${feed.total} total artikel).`
     );
   } else {
-    console.log("✅ Data WABetaInfo identik. README diregenerasi tanpa perubahan isi.");
+    console.log("Data WABetaInfo tidak berubah. README diregenerasi tanpa perubahan isi.");
   }
 
   if (newPosts.length > 0) {
     if (isSeedRun) {
-      console.log(`ℹ️ Seed awal (${newPosts.length} artikel): notifikasi Discord dilewati.`);
+      console.log(`Seed awal (${newPosts.length} artikel): notifikasi Discord dilewati.`);
     } else if (!WEBHOOK_URL) {
-      console.log("ℹ️ WEBHOOK_URL kosong: notifikasi Discord dilewati.");
+      console.log("WEBHOOK_URL kosong: notifikasi Discord dilewati.");
     } else {
       const sent = await sendNewPosts(newPosts, categoryMap);
-      if (sent) console.log(`📨 ${newPosts.length} artikel baru dikirim ke Discord.`);
+      if (sent) console.log(`${newPosts.length} artikel baru dikirim ke Discord.`);
     }
   }
 }

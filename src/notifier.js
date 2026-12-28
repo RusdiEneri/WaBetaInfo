@@ -55,7 +55,7 @@ export async function sendNewPosts(newPosts, categoryMap) {
     await axios.post(
       WEBHOOK_URL,
       {
-        content: `🆕 **${newPosts.length} artikel baru** dari WABetaInfo${extra}`,
+        content: `**${newPosts.length} artikel baru** dari WABetaInfo${extra}`,
         embeds,
         allowed_mentions: { parse: [] },
       },

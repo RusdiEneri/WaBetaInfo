@@ -4,7 +4,6 @@ dotenv.config();
 // Kosongkan jika tidak ingin notifikasi Discord (README tetap update)
 export const WEBHOOK_URL = process.env.WEBHOOK_URL || "";
 
-// REST API WordPress wabetainfo.com
 export const API_BASE = "https://wabetainfo.com/wp-json/wp/v2";
 export const SOURCE_URL = "https://wabetainfo.com/";
 

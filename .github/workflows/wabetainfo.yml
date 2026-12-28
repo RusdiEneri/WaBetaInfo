@@ -39,7 +39,6 @@ jobs:
           git config --global user.email "nuruddinrusydiilham@gmail.com"
           git config --global pull.rebase true
 
-          # Aktifkan SSH signing hanya jika secret COMMIT_SIGNING_KEY tersedia
           if [ -n "$COMMIT_SIGNING_KEY" ]; then
             mkdir -p ~/.ssh
             printf '%s\n' "$COMMIT_SIGNING_KEY" > ~/.ssh/commit_signing_key
@@ -47,9 +46,9 @@ jobs:
             git config --global gpg.format ssh
             git config --global user.signingkey ~/.ssh/commit_signing_key
             git config --global commit.gpgsign true
-            echo "🔐 SSH commit signing aktif."
+            echo "SSH commit signing aktif."
           else
-            echo "ℹ️ Secret COMMIT_SIGNING_KEY kosong -> commit tanpa signature."
+            echo "Secret COMMIT_SIGNING_KEY kosong, commit tanpa signature."
           fi
 
           git remote set-url origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
@@ -99,10 +98,10 @@ jobs:
 
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
-            echo "✅ Tidak ada perubahan."
+            echo "Tidak ada perubahan."
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
-            echo "📝 README/data berubah."
+            echo "README/data berubah."
             git diff --cached --stat
           fi
 
@@ -113,7 +112,6 @@ jobs:
 
           TIMESTAMP=$(TZ=Asia/Jakarta date +"%Y-%m-%d %H:%M:%S WIB")
 
-          # Flag -S hanya dipakai jika commit signing dikonfigurasi
           SIGN_FLAG=""
           if [ "$(git config --global --bool commit.gpgsign || true)" = "true" ]; then
             SIGN_FLAG="-S"
@@ -128,11 +126,11 @@ jobs:
 
             if git fetch origin "$BRANCH" && git rebase "origin/$BRANCH"; then
               if git push origin "$BRANCH"; then
-                echo "✅ Push berhasil."
+                echo "Push berhasil."
                 exit 0
               fi
             else
-              echo "⚠️ Rebase gagal."
+              echo "Rebase gagal."
               git rebase --abort || true
             fi
 
@@ -140,10 +138,10 @@ jobs:
             sleep 10
           done
 
-          echo "❌ Push gagal setelah 5 percobaan."
+          echo "Push gagal setelah 5 percobaan."
           exit 1
 
       - name: No changes
         if: steps.changes.outputs.changed == 'false'
         run: |
-          echo "✅ Data WABetaInfo belum berubah. Tidak membuat commit."
+          echo "Data WABetaInfo belum berubah. Tidak membuat commit."

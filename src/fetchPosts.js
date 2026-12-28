@@ -48,7 +48,6 @@ const safeChar = (code) => {
   }
 };
 
-// Decode entity HTML (&#8217; / &hellip; / &nbsp;) tanpa dependensi tambahan
 const decodeEntities = (text) =>
   String(text || "")
     .replace(/&#x([0-9a-f]+);/gi, (_, hex) => safeChar(parseInt(hex, 16)))

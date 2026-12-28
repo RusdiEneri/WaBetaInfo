@@ -82,8 +82,7 @@ export function writeHistory(history) {
   fs.writeFileSync(HISTORY_PATH, JSON.stringify(history.slice(0, MAX_HISTORY), null, 2) + "\n", "utf8");
 }
 
-// Gabungkan artikel dari API ke riwayat lama.
-// Artikel baru -> firstSeenAt diisi; artikel lama yang berubah -> konten diperbarui tanpa dianggap baru.
+// Artikel baru mengisi firstSeenAt; pembaruan artikel lama tidak dianggap artikel baru.
 export function mergeHistory(history, posts, nowIso) {
   const next = history.map((item) => ({ ...item }));
   const indexById = new Map(next.map((item, index) => [item.id, index]));

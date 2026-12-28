@@ -5,20 +5,26 @@ import { SOURCE_URL } from "./config.js";
 const README_PATH = path.resolve("README.md");
 const FEATURED_COUNT = 10;
 
-const CATEGORY_ICON = {
-  android: "📱",
-  ios: "🍎",
-  web: "🌐",
-  windows: "🪟",
-  mac: "💻",
-  news: "📰",
-  blog: "📝",
-  help: "❓",
-  deprecated: "🗑️",
-  unknown: "🏷️",
+// Nama kategori untuk teks (API mengirim huruf kapital semua)
+const CATEGORY_LABEL = {
+  android: "Android",
+  ios: "iOS",
+  web: "Web",
+  windows: "Windows",
+  mac: "Mac",
+  news: "News",
+  blog: "Blog",
+  help: "Help",
+  deprecated: "Deprecated",
+  unknown: "Unknown",
 };
 
-const iconFor = (slug) => CATEGORY_ICON[String(slug || "").toLowerCase()] || "🏷️";
+const categoryLabel = (slug, fallback) => {
+  const key = String(slug || "").toLowerCase();
+  if (CATEGORY_LABEL[key]) return CATEGORY_LABEL[key];
+  const name = String(fallback || key || "-").toLowerCase();
+  return name.charAt(0).toUpperCase() + name.slice(1);
+};
 
 const formatNumber = (value) => new Intl.NumberFormat("id-ID").format(Number(value) || 0);
 
@@ -78,7 +84,10 @@ const truncate = (text, max) => {
 
 const categoryTags = (post, categoryMap) => {
   const names = (post.categories || [])
-    .map((id) => categoryMap.get(Number(id))?.name || `#${id}`)
+    .map((id) => {
+      const category = categoryMap.get(Number(id));
+      return category ? categoryLabel(category.slug, category.name) : `#${id}`;
+    })
     .filter(Boolean);
   return names.length ? names.map((name) => `\`${escapeMd(name)}\``).join(" ") : "-";
 };
@@ -121,59 +130,43 @@ export function buildReadme({ history, categories, categoryMap, total, updatedAt
     ? buildCardRows(history, categoryMap)
     : "| - | _Belum ada artikel._ |";
 
-  const categoryRows = activeCategories.length
-    ? activeCategories
-        .map(
-          (c) =>
-            `| ${iconFor(c.slug)} **${escapeMd(c.name)}** | \`${escapeMd(c.slug)}\` | ${formatNumber(c.count)} |`
-        )
-        .join("\n")
-    : "| - | - | - |";
-
   const historyRows = history.length
     ? buildHistoryRows(history, categoryMap)
     : "| - | - | - | _Belum ada artikel._ |";
 
   const latestLine = latest
-    ? `🆕 **Artikel terbaru:** [${escapeMd(latest.title)}](${urlFor(latest.link)}), terbit ${formatDate(latest.publishedAt)} WIB`
-    : "🆕 **Artikel terbaru:** -";
+    ? `Artikel terbaru: [${escapeMd(latest.title)}](${urlFor(latest.link)}), terbit ${formatDate(latest.publishedAt)} WIB.`
+    : "Artikel terbaru: belum ada.";
 
-  return `# 📰 WABetaInfo: Berita & Bocoran WhatsApp Terbaru
+  const categoryLine = activeCategories.length
+    ? `Jumlah artikel per kategori: ${activeCategories
+        .map((c) => `${categoryLabel(c.slug, c.name)} ${formatNumber(c.count)}`)
+        .join(", ")}.`
+    : "";
 
-> Berita, bocoran fitur, dan pembaruan WhatsApp Beta dari **[WABetaInfo](${SOURCE_URL})**. Data diambil dari REST API WordPress situs sumber, lalu README ini diperbarui otomatis oleh **GitHub Actions** setiap 30 menit.
+  return `# WABetaInfo: Berita & Bocoran WhatsApp Terbaru
 
-🕒 **Update terakhir:** ${formatDateTime(updatedAt)} WIB
-📚 **Artikel di riwayat:** ${history.length}
-🗂️ **Total artikel di sumber:** ${formatNumber(total)}
+> Data berita dan bocoran fitur WhatsApp Beta dari **[WABetaInfo](${SOURCE_URL})**, diambil lewat REST API WordPress situs sumber. README ini diperbarui otomatis oleh **GitHub Actions** setiap 30 menit.
+
+Update terakhir ${formatDateTime(updatedAt)} WIB. Riwayat memuat ${history.length} dari ${formatNumber(total)} artikel di sumber.
+
 ${latestLine}
 
----
+${categoryLine}
 
-## 🆕 Berita Terbaru
+## Berita Terbaru
 
 | Thumbnail | Artikel |
 | --- | --- |
 ${cardRows}
 
----
-
-## 📊 Statistik Kategori
-
-| Kategori | Slug | Total Artikel |
-| --- | --- | ---: |
-${categoryRows}
-
----
-
-## 🗂️ Riwayat ${history.length} Artikel Terakhir
+## Riwayat ${history.length} Artikel Terakhir
 
 | # | Tanggal (WIB) | Kategori | Artikel |
 | ---: | --- | --- | --- |
 ${historyRows}
 
----
-
-## 🛠️ Cara Kerja Repository Ini
+## Cara Kerja Repository Ini
 
 - Workflow \`.github/workflows/wabetainfo.yml\` berjalan otomatis setiap **30 menit** (serta via \`workflow_dispatch\` / push perubahan workflow, \`src/\`, atau \`package.json\`).
 - \`src/fetchPosts.js\` mengambil data JSON dari REST API WordPress WABetaInfo:
@@ -187,7 +180,7 @@ ${historyRows}
 - README selalu diregenerasi tiap run agar perubahan template ikut terpakai. Workflow hanya commit jika isi file benar-benar berubah, jadi tidak ada commit kosong.
 - Jika API gagal, run ikut gagal tanpa menyentuh README/state. Jika API mengembalikan 0 artikel, run dilewati.
 
-### ⚙️ Variabel Environment (opsional)
+### Variabel Environment (opsional)
 
 | Variabel | Default | Keterangan |
 | --- | --- | --- |
@@ -195,15 +188,7 @@ ${historyRows}
 | \`CATEGORIES\` | _(kosong)_ | ID kategori dipisah koma. Kosong = semua kategori. Contoh: \`16,19\` |
 | \`MAX_HISTORY\` | \`30\` | Jumlah artikel yang disimpan di riwayat & ditampilkan di README (maks 100) |
 
----
-
-<div align="center">
-
-Dibuat dengan ❤️ oleh [RusdiEneri](https://github.com/RusdiEneri). Sumber data: [WABetaInfo](${SOURCE_URL}).
-
-_README ini dibuat otomatis oleh GitHub Actions. Jangan edit manual._
-
-</div>
+Sumber data: [WABetaInfo](${SOURCE_URL}). Dibuat oleh [RusdiEneri](https://github.com/RusdiEneri). README ini dibuat otomatis oleh GitHub Actions, jangan edit manual.
 `;
 }
 
