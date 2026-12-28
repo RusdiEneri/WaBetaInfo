@@ -1,5 +1,5 @@
 import axios from "axios";
-import { API_BASE, CATEGORIES, CATEGORY_SLUGS, MAX_HISTORY } from "./config.js";
+import { API_BASE, categorySlugs, MAX_HISTORY } from "./config.js";
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -78,7 +78,6 @@ export function normalizePost(post) {
     link: post.URL || "",
     title: stripHtml(post.title || ""),
     excerpt: cleanExcerpt(post.excerpt || ""),
-    description: cleanExcerpt(post.excerpt || ""),
     image: pickImage(post),
     publishedAt: toIso(post.date),
     modifiedAt: toIso(post.modified || post.date),
@@ -143,7 +142,7 @@ export async function fetchPosts() {
     fields: FIELDS,
   };
 
-  const slugs = CATEGORY_SLUGS.length ? CATEGORY_SLUGS : CATEGORIES;
+  const slugs = categorySlugs();
   if (slugs.length > 0) {
     params.category = slugs.join(",");
   }

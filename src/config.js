@@ -17,8 +17,10 @@ export const CATEGORY_SLUGS = (process.env.CATEGORIES || "")
   .map((s) => s.trim().toLowerCase())
   .filter(Boolean);
 
-// Kompatibilitas lama: nilai angka diubah ke slug yang setara
+// Nilai angka lama (ID kategori) tetap diterima dan dipetakan ke slug
 const ID_TO_SLUG = { 16: "android", 19: "ios", 18: "web", 17: "windows", 99: "mac", 98: "news", 100: "help", 65: "deprecated" };
-export const CATEGORIES = CATEGORY_SLUGS.filter((s) => /^\d+$/.test(s)).map((s) => ID_TO_SLUG[s]).filter(Boolean);
+
+export const categorySlugs = () =>
+  CATEGORY_SLUGS.map((s) => (/^\d+$/.test(s) ? ID_TO_SLUG[s] : s)).filter(Boolean);
 
 export const MAX_HISTORY = Math.min(Math.max(Number(process.env.MAX_HISTORY) || 30, 1), 100);

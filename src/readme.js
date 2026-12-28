@@ -96,7 +96,7 @@ const buildCardRows = (history, categoryMap) =>
   history
     .slice(0, FEATURED_COUNT)
     .map((post) => {
-      const summary = truncate(post.description || post.excerpt || "", 220);
+      const summary = truncate(post.excerpt || "", 220);
       const detail = [
         `Terbit ${formatDate(post.publishedAt)} WIB`,
         post.readingTime ? `estimasi ${post.readingTime} menit baca` : null,

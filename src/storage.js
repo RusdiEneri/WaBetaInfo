@@ -8,13 +8,39 @@ const HISTORY_PATH = path.resolve("data/history.json");
 
 const sha1 = (payload) => crypto.createHash("sha1").update(JSON.stringify(payload)).digest("hex");
 
+// Daftar field yang disimpan. Record lama yang punya field usang dibersihkan saat dibaca.
+const RECORD_FIELDS = [
+  "id",
+  "slug",
+  "link",
+  "title",
+  "excerpt",
+  "image",
+  "publishedAt",
+  "modifiedAt",
+  "categories",
+  "categorySlugs",
+  "author",
+  "readingTime",
+  "firstSeenAt",
+  "updatedAt",
+  "fingerprint",
+];
+
+const pickRecord = (record) => {
+  const out = {};
+  for (const key of RECORD_FIELDS) {
+    if (record[key] !== undefined) out[key] = record[key];
+  }
+  return out;
+};
+
 // Fingerprint hanya berisi field yang benar-benar ditampilkan di README / notifikasi
 export function getPostFingerprint(post) {
   return sha1({
     id: post.id,
     title: post.title,
     excerpt: post.excerpt,
-    description: post.description,
     link: post.link,
     image: post.image,
     publishedAt: post.publishedAt,
@@ -71,7 +97,18 @@ export function readHistory() {
     if (!fs.existsSync(HISTORY_PATH)) return [];
     const data = JSON.parse(fs.readFileSync(HISTORY_PATH, "utf8"));
     if (!Array.isArray(data)) return [];
-    return data.filter((post) => post && typeof post === "object" && post.id != null);
+
+    const cleaned = data
+      .filter((post) => post && typeof post === "object" && post.id != null)
+      .map(pickRecord)
+      .slice(0, MAX_HISTORY);
+
+    // Tulis ulang bila ada field usang atau sisa record di luar batas
+    if (JSON.stringify(cleaned) !== JSON.stringify(data)) {
+      writeHistory(cleaned);
+    }
+
+    return cleaned;
   } catch {
     return [];
   }
@@ -84,8 +121,7 @@ export function writeHistory(history) {
 
 // Artikel baru mengisi firstSeenAt; pembaruan artikel lama tidak dianggap artikel baru.
 export function mergeHistory(history, posts, nowIso) {
-  const next = history.map((item) => ({ ...item }));
-  const indexById = new Map(next.map((item, index) => [item.id, index]));
+  const next = history.map((item) => ({ ...item }));  const indexById = new Map(next.map((item, index) => [item.id, index]));
   const newPosts = [];
   let touched = false;
 

@@ -32,7 +32,7 @@ export async function sendNewPosts(newPosts, categoryMap) {
     const embed = {
       title: truncate(post.title || "(tanpa judul)", 256),
       url: post.link,
-      description: truncate(post.description || post.excerpt || "-", 350),
+      description: truncate(post.excerpt || "-", 350),
       color: COLOR,
       fields,
       footer: { text: "WABetaInfo" },
