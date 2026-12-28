@@ -1,5 +1,26 @@
 [
   {
+    "id": 51043,
+    "slug": "whatsapp-is-rolling-out-a-hub-to-find-recent-media-files-on-ios",
+    "link": "https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-to-find-recent-media-files-on-ios/",
+    "title": "WhatsApp is rolling out a hub to find recent media files on iOS",
+    "excerpt": "WhatsApp is bringing a new hub to the app settings to find recent media files quickly. With this feature, users can open one section to see the latest media files without opening their conversations. WhatsApp only shows media users received in their chats, so the hub focuses on recent items instead of older files.",
+    "image": "https://wabetainfo.com/wp-content/uploads/2026/10/WA_NEW_MEDIA_HUB_SETTINGS_IOS_FEATURE.webp",
+    "publishedAt": "2026-12-28T10:00:09.000Z",
+    "modifiedAt": "2026-12-28T10:00:09.000Z",
+    "categories": [
+      19
+    ],
+    "categorySlugs": [
+      "ios"
+    ],
+    "author": "WABetaInfo",
+    "readingTime": 4,
+    "firstSeenAt": "2026-12-28T18:03:38.075Z",
+    "updatedAt": "2026-12-28T18:03:38.075Z",
+    "fingerprint": "7371f58a89b990618743c1ce2044b8b499a5b7e2"
+  },
+  {
     "id": 51042,
     "slug": "whatsapp-is-rolling-out-a-hub-for-recent-chat-media-on-android",
     "link": "https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-for-recent-chat-media-on-android/",
@@ -627,30 +648,5 @@
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
     "updatedAt": "2026-12-28T00:39:34.926Z",
     "fingerprint": "266ceda66a496c6957a3a61ae155cd1bbece1028"
-  },
-  {
-    "id": 50661,
-    "slug": "whatsapp-is-updating-the-username-key-on-android-and-ios",
-    "link": "https://wabetainfo.com/whatsapp-is-updating-the-username-key-on-android-and-ios/",
-    "title": "WhatsApp is updating the username key on Android and iOS",
-    "excerpt": "WhatsApp is rolling out an update to the username key that makes it longer and harder to guess. With this feature, users can now set a username key with 6 characters instead of 4. In addition, they can choose between a numeric and an alphanumeric format. Finally, users can better control who can contact them…",
-    "image": "https://wabetainfo.com/wp-content/uploads/2026/11/WA_UPDATED_USERNAME_KEY_FEATURE_ANDROID.webp",
-    "publishedAt": "2026-12-06T00:00:08.000Z",
-    "modifiedAt": "2026-12-06T00:00:08.000Z",
-    "categories": [
-      16,
-      19,
-      98
-    ],
-    "categorySlugs": [
-      "android",
-      "ios",
-      "news"
-    ],
-    "author": "WABetaInfo",
-    "readingTime": 5,
-    "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:39:34.926Z",
-    "fingerprint": "74c72795982df9917b9cf8ec7d3fc8858823909f"
   }
 ]
