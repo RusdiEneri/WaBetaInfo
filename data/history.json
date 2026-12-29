@@ -1,5 +1,28 @@
 [
   {
+    "id": 51060,
+    "slug": "whatsapp-celebrates-2027-with-a-disco-ball-in-the-chat-screen",
+    "link": "https://wabetainfo.com/whatsapp-celebrates-2027-with-a-disco-ball-in-the-chat-screen/",
+    "title": "WhatsApp celebrates 2027 with a disco ball in the chat screen",
+    "excerpt": "WhatsApp is rolling out a new animation to celebrate 2027 in the chat interface. When users react to a message using the Party Popper emoji, WhatsApp shows a full-screen effect with a disco ball and confetti. WhatsApp is adding this festive effect just before the new year.",
+    "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_NEW_2027_ANIMATION_REACTIONS_FEATURE_ANDROID_IOS.webp",
+    "publishedAt": "2026-12-29T00:00:05.000Z",
+    "modifiedAt": "2026-12-29T00:00:05.000Z",
+    "categories": [
+      16,
+      19
+    ],
+    "categorySlugs": [
+      "android",
+      "ios"
+    ],
+    "author": "WABetaInfo",
+    "readingTime": 4,
+    "firstSeenAt": "2026-12-29T02:02:34.826Z",
+    "updatedAt": "2026-12-29T02:02:34.826Z",
+    "fingerprint": "e53f5d8c073c2ea51a094c9724b0b31b20ee1722"
+  },
+  {
     "id": 51043,
     "slug": "whatsapp-is-rolling-out-a-hub-to-find-recent-media-files-on-ios",
     "link": "https://wabetainfo.com/whatsapp-is-rolling-out-a-hub-to-find-recent-media-files-on-ios/",
@@ -627,26 +650,5 @@
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
     "updatedAt": "2026-12-28T00:39:34.926Z",
     "fingerprint": "55f943549e5922b3d3d5cb7911a7c30c70ecd658"
-  },
-  {
-    "id": 50666,
-    "slug": "whatsapp-is-rolling-out-channel-update-insights-on-android",
-    "link": "https://wabetainfo.com/whatsapp-is-rolling-out-channel-update-insights-on-android/",
-    "title": "WhatsApp is rolling out channel update insights on Android",
-    "excerpt": "WhatsApp is rolling out a new feature that lets channel admins check the performance of individual updates. Admins can open the insights screen for a specific update to see certain metrics. This feature allows admins to understand which update their audience appreciates the most.",
-    "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_NEW_INSIGHTS_CHANNEL_UPDATE_FEATURE_ANDROID.webp",
-    "publishedAt": "2026-12-07T00:00:05.000Z",
-    "modifiedAt": "2026-12-07T00:00:05.000Z",
-    "categories": [
-      16
-    ],
-    "categorySlugs": [
-      "android"
-    ],
-    "author": "WABetaInfo",
-    "readingTime": 4,
-    "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:39:34.926Z",
-    "fingerprint": "266ceda66a496c6957a3a61ae155cd1bbece1028"
   }
 ]
