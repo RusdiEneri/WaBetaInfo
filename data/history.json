@@ -1,5 +1,26 @@
 [
   {
+    "id": 51076,
+    "slug": "whatsapp-is-testing-membership-questions-for-groups-on-android",
+    "link": "https://wabetainfo.com/whatsapp-is-testing-membership-questions-for-groups-on-android/",
+    "title": "WhatsApp is testing membership questions for groups on Android",
+    "excerpt": "WhatsApp is working on a feature that lets admins ask some questions to people who want to join a group chat. Admins who approve new members may not know who is sending a request. With this update, WhatsApp will make it easier for admins to decide who can join their group by reading their answers…",
+    "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_MEMBERSHIP_QUESTIONS_FEATURE_ANDROID.webp",
+    "publishedAt": "2026-12-30T00:00:08.000Z",
+    "modifiedAt": "2026-12-30T00:07:27.000Z",
+    "categories": [
+      16
+    ],
+    "categorySlugs": [
+      "android"
+    ],
+    "author": "WABetaInfo",
+    "readingTime": 4,
+    "firstSeenAt": "2026-12-30T03:39:41.747Z",
+    "updatedAt": "2026-12-30T03:39:41.747Z",
+    "fingerprint": "340168f26dd012c6a452f74c3f13bb8350238c94"
+  },
+  {
     "id": 51060,
     "slug": "whatsapp-celebrates-2027-with-a-disco-ball-in-the-chat-screen",
     "link": "https://wabetainfo.com/whatsapp-celebrates-2027-with-a-disco-ball-in-the-chat-screen/",
@@ -629,26 +650,5 @@
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
     "updatedAt": "2026-12-28T00:39:34.926Z",
     "fingerprint": "403168ff04538d375e4eef97fe31e02d5f82d493"
-  },
-  {
-    "id": 50667,
-    "slug": "whatsapp-is-rolling-out-update-insights-in-channels-on-ios",
-    "link": "https://wabetainfo.com/whatsapp-is-rolling-out-update-insights-in-channels-on-ios/",
-    "title": "WhatsApp is rolling out update insights in channels on iOS",
-    "excerpt": "WhatsApp is introducing a feature that lets channel admins get insights for individual updates. Admins can tap and hold any update to open the message menu and access the insights screen. WhatsApp offers insights for views, reactions, forwards, and stars.",
-    "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_VIEW_INSIGHTS_CHANNEL_UPDATE_FEATURE_IOS.webp",
-    "publishedAt": "2026-12-07T10:00:04.000Z",
-    "modifiedAt": "2026-12-07T10:00:04.000Z",
-    "categories": [
-      19
-    ],
-    "categorySlugs": [
-      "ios"
-    ],
-    "author": "WABetaInfo",
-    "readingTime": 4,
-    "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:39:34.926Z",
-    "fingerprint": "55f943549e5922b3d3d5cb7911a7c30c70ecd658"
   }
 ]
