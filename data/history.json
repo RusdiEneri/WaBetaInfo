@@ -1,5 +1,30 @@
 [
   {
+    "id": 51088,
+    "slug": "whatsapp-rolled-out-usernames-security-and-new-design-in-2026",
+    "link": "https://wabetainfo.com/whatsapp-rolled-out-usernames-security-and-new-design-in-2026/",
+    "title": "WhatsApp rolled out usernames, security, and new design in 2026",
+    "excerpt": "WhatsApp released many updates in 2026 to make the app more private, secure, and modern. From usernames to new security tools, WhatsApp introduced several features that protect accounts and make it easier for users to message new people. This post brings the most important updates in the same story for you.",
+    "image": "https://wabetainfo.com/wp-content/uploads/2026/07/WA_FULL_USERNAME_UPDATE_WITH_BANNER_FEATURE_ANDROID_IOS.webp",
+    "publishedAt": "2026-12-31T00:00:05.000Z",
+    "modifiedAt": "2026-12-31T00:00:05.000Z",
+    "categories": [
+      16,
+      19,
+      98
+    ],
+    "categorySlugs": [
+      "android",
+      "ios",
+      "news"
+    ],
+    "author": "WABetaInfo",
+    "readingTime": 19,
+    "firstSeenAt": "2026-12-31T00:35:51.513Z",
+    "updatedAt": "2026-12-31T00:35:51.513Z",
+    "fingerprint": "a6f0a9fe4202b5ceab81f49944ae40bf17feb7a7"
+  },
+  {
     "id": 51076,
     "slug": "whatsapp-is-testing-membership-questions-for-groups-on-android",
     "link": "https://wabetainfo.com/whatsapp-is-testing-membership-questions-for-groups-on-android/",
@@ -629,26 +654,5 @@
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
     "updatedAt": "2026-12-28T00:39:34.926Z",
     "fingerprint": "66887da228fcbbc96f3ecc782b8070a8202b4740"
-  },
-  {
-    "id": 50698,
-    "slug": "whatsapp-is-testing-a-new-premium-profile-badge-on-android",
-    "link": "https://wabetainfo.com/whatsapp-is-testing-a-new-premium-profile-badge-on-android/",
-    "title": "WhatsApp is testing a new premium profile badge on Android",
-    "excerpt": "WhatsApp is working on a new feature that shows a premium badge in the profile page and the chat info screen. WhatsApp will automatically display the profile badge once users subscribe to the premium plan. This update will give their profile a recognizable mark of their subscription.",
-    "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_PROFILE_BADGE_WHATSAPP_PLUS_FEATURE_ANDROID.webp",
-    "publishedAt": "2026-12-08T00:00:08.000Z",
-    "modifiedAt": "2026-12-08T00:00:08.000Z",
-    "categories": [
-      16
-    ],
-    "categorySlugs": [
-      "android"
-    ],
-    "author": "WABetaInfo",
-    "readingTime": 4,
-    "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:39:34.926Z",
-    "fingerprint": "403168ff04538d375e4eef97fe31e02d5f82d493"
   }
 ]
