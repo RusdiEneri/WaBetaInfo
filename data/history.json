@@ -1,5 +1,28 @@
 [
   {
+    "id": 51124,
+    "slug": "whatsapp-releases-sim-binding-in-india-on-android-and-ios",
+    "link": "https://wabetainfo.com/whatsapp-releases-sim-binding-in-india-on-android-and-ios/",
+    "title": "WhatsApp releases SIM binding in India on Android and iOS",
+    "excerpt": "WhatsApp complies with India’s new regulation that links every account to an active SIM card. The Indian government introduced this rule for messaging apps to limit how criminals misuse messaging services remotely to run scams. Users in India need to confirm that they have the registered SIM card in their phone to keep using WhatsApp.",
+    "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_SIM_BINDING_INDIA_REGULATION_FEATURE_ANDROID_IOS.webp",
+    "publishedAt": "2027-01-01T00:00:05.000Z",
+    "modifiedAt": "2027-01-01T00:00:05.000Z",
+    "categories": [
+      16,
+      19
+    ],
+    "categorySlugs": [
+      "android",
+      "ios"
+    ],
+    "author": "WABetaInfo",
+    "readingTime": 4,
+    "firstSeenAt": "2027-01-01T03:01:59.406Z",
+    "updatedAt": "2027-01-01T03:01:59.406Z",
+    "fingerprint": "9e4a0256ec84d10a9e270e1dfd5b9366e321d105"
+  },
+  {
     "id": 51088,
     "slug": "whatsapp-rolled-out-usernames-security-and-new-design-in-2026",
     "link": "https://wabetainfo.com/whatsapp-rolled-out-usernames-security-and-new-design-in-2026/",
@@ -631,28 +654,5 @@
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
     "updatedAt": "2026-12-28T00:39:34.926Z",
     "fingerprint": "b32af30e9902c91d2d4beda0104cb7fdee13115d"
-  },
-  {
-    "id": 50707,
-    "slug": "whatsapp-announces-scam-alert-on-android-and-ios",
-    "link": "https://wabetainfo.com/whatsapp-announces-scam-alert-on-android-and-ios/",
-    "title": "WhatsApp announces Scam Alert on Android and iOS",
-    "excerpt": "WhatsApp is rolling out a feature that warns users when a message from an unknown sender contains patterns that scammers use to deceive people. The feature pauses the chat to give users the information they need to decide whether to block the sender or continue the conversation. This feature works on the device, so WhatsApp…",
-    "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_SCAM_ALERT_FEATURE_ANDROID.webp",
-    "publishedAt": "2026-12-08T11:18:33.000Z",
-    "modifiedAt": "2026-12-08T11:18:33.000Z",
-    "categories": [
-      16,
-      19
-    ],
-    "categorySlugs": [
-      "android",
-      "ios"
-    ],
-    "author": "WABetaInfo",
-    "readingTime": 4,
-    "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:39:34.926Z",
-    "fingerprint": "66887da228fcbbc96f3ecc782b8070a8202b4740"
   }
 ]
