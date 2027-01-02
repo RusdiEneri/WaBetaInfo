@@ -1,5 +1,26 @@
 [
   {
+    "id": 50633,
+    "slug": "whatsapp-launches-tools-to-format-group-descriptions-on-ios",
+    "link": "https://wabetainfo.com/whatsapp-launches-tools-to-format-group-descriptions-on-ios/",
+    "title": "WhatsApp launches tools to format group descriptions on iOS",
+    "excerpt": "WhatsApp is rolling out a feature that lets users quickly format their group descriptions. WhatsApp introduced a toolbar to let admins apply bold, italic, unordered lists, ordered lists, and hyperlinks. With the new toolbar, admins can share group information without typing any syntax.",
+    "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_NEW_GROUP_DESCRIPTION_WITH_FORMATTING_TOOLS_FEATURE_IOS.webp",
+    "publishedAt": "2027-01-02T00:00:04.000Z",
+    "modifiedAt": "2027-01-02T00:00:04.000Z",
+    "categories": [
+      19
+    ],
+    "categorySlugs": [
+      "ios"
+    ],
+    "author": "WABetaInfo",
+    "readingTime": 4,
+    "firstSeenAt": "2027-01-02T01:06:46.799Z",
+    "updatedAt": "2027-01-02T01:06:46.799Z",
+    "fingerprint": "f81efabade8f881bdb592d1b0b579d3cdfdf2a58"
+  },
+  {
     "id": 51124,
     "slug": "whatsapp-releases-sim-binding-in-india-on-android-and-ios",
     "link": "https://wabetainfo.com/whatsapp-releases-sim-binding-in-india-on-android-and-ios/",
@@ -633,26 +654,5 @@
     "firstSeenAt": "2026-12-28T00:01:19.305Z",
     "updatedAt": "2026-12-28T00:39:34.926Z",
     "fingerprint": "c85109be295437e1c1cb14197e2e0ccced2ad79d"
-  },
-  {
-    "id": 50716,
-    "slug": "whatsapp-is-testing-a-feature-to-delete-screenshots-on-android",
-    "link": "https://wabetainfo.com/whatsapp-is-testing-a-feature-to-delete-screenshots-on-android/",
-    "title": "WhatsApp is testing a feature to delete screenshots on Android",
-    "excerpt": "WhatsApp is working on a new storage tool that lets users find and delete screenshots from their chats. WhatsApp uses a local AI model to identify screenshots and keep them private. The update will make it easier for users to free up storage by reviewing and deleting screenshots from the same interface.",
-    "image": "https://wabetainfo.com/wp-content/uploads/2026/12/WA_STORAGE_MANAGEMENT_TOOL_SCREENSHOT_FEATURE_ANDROID.webp",
-    "publishedAt": "2026-12-09T00:00:04.000Z",
-    "modifiedAt": "2026-12-09T00:11:05.000Z",
-    "categories": [
-      16
-    ],
-    "categorySlugs": [
-      "android"
-    ],
-    "author": "WABetaInfo",
-    "readingTime": 4,
-    "firstSeenAt": "2026-12-28T00:01:19.305Z",
-    "updatedAt": "2026-12-28T00:39:34.926Z",
-    "fingerprint": "b32af30e9902c91d2d4beda0104cb7fdee13115d"
   }
 ]
